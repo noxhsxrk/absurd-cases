@@ -227,7 +227,7 @@ export const Street: React.FC<{t: number; out?: number}> = ({t, out = 0}) => {
 // a lamp on a cord swinging over it. The jar sits at the table centre (0, 0.76, 0).
 // =====================================================================================================
 export const TABLE_TOP = 0.76;
-export const Interro: React.FC<{t: number; swing: number; hideS?: boolean}> = ({t, swing, hideS}) => {
+export const Interro: React.FC<{t: number; swing: number; hideS?: boolean; chairs?: boolean; lampUp?: number}> = ({t, swing, hideS, chairs = true, lampUp = 0}) => {
   const wall = paint('int-wall', '#5E8587', [2, 1], 0.25), floor = tiles('int-floor', '#7C8286', '#6A6F73', 6, [3, 3]);
   const sway = Math.sin(t * 2.1) * 0.22 * swing;
   const steel = M('#9AA2A8', 0.35, 0.7);
@@ -243,7 +243,7 @@ export const Interro: React.FC<{t: number; swing: number; hideS?: boolean}> = ({
       {/* table + chairs */}
       <Bx p={[0, TABLE_TOP - 0.02, 0]} s={[1.5, 0.04, 0.85]} m={steel} />
       {[[-0.7, -0.38], [0.7, -0.38], [-0.7, 0.38], [0.7, 0.38]].map(([x, z], i) => <Bx key={i} p={[x, (TABLE_TOP - 0.04) / 2, z]} s={[0.04, TABLE_TOP - 0.04, 0.04]} m={steel} />)}
-      {[[0, -0.85, 0], [0, 0.85, Math.PI]].map(([x, z, r], i) => <group key={i} position={[x, 0, z]} rotation={[0, r, 0]}>
+      {chairs && [[0, -0.85, 0], [0, 0.85, Math.PI]].map(([x, z, r], i) => <group key={i} position={[x, 0, z]} rotation={[0, r, 0]}>
         <Bx p={[0, 0.45, 0]} s={[0.44, 0.04, 0.42]} m={M('#2F3437', 0.6, 0.3)} /><Bx p={[0, 0.72, -0.2]} s={[0.44, 0.5, 0.03]} m={M('#2F3437', 0.6, 0.3)} />
         {[[-0.2, -0.18], [0.2, -0.18], [-0.2, 0.18], [0.2, 0.18]].map(([a, b], k) => <Bx key={k} p={[a, 0.22, b]} s={[0.025, 0.44, 0.025]} m={steel} />)}
       </group>)}
@@ -251,7 +251,7 @@ export const Interro: React.FC<{t: number; swing: number; hideS?: boolean}> = ({
       <Bx p={[-0.45, TABLE_TOP + 0.008, 0.1]} s={[0.24, 0.016, 0.32]} m={M('#C9A86A', 0.9)} cast={false} />
       <mesh castShadow position={[0.5, TABLE_TOP + 0.05, -0.2]} material={M('#F2F0EA', 0.5)}><cylinderGeometry args={[0.04, 0.035, 0.1, 12]} /></mesh>
       {/* the swinging lamp */}
-      <group position={[0, 2.8, 0]} rotation={[0, 0, sway]}>
+      <group position={[0, 2.8 + lampUp, 0]} rotation={[0, 0, sway]}>
         <mesh position={[0, -0.45, 0]} material={M('#111', 0.6)}><cylinderGeometry args={[0.006, 0.006, 0.9, 4]} /></mesh>
         <mesh castShadow position={[0, -0.97, 0]} material={M('#2B3033', 0.4, 0.6)}><coneGeometry args={[0.22, 0.18, 18, 1, true]} /></mesh>
         <mesh position={[0, -1.02, 0]} material={MB('#FFF0C8')}><sphereGeometry args={[0.05, 10, 8]} /></mesh>
