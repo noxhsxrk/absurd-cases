@@ -1,19 +1,21 @@
 ---
 name: "absurd-shorts-study"
-description: "End-to-end workflow for Nox's Thai absurd narrator shorts 'ชายคนนี้ … นั่นคือ[ข้อหา] เขาเลยโทรแจ้งตำรวจ' (police formula only, ≤30 s, low-poly 3D, 9:16; three.js/Remotion in C:\\Claude\\absurd-cases, Stable Audio Open foley with a shared SFX index, run in Claude Code on Nox's PC): idea → script → Fenrir voice → plan → shots → SFX → mix → render → QA → hand-off → cleanup. Use it for ANY work on this series, including short Thai requests such as 'ช่วยคิดตอนต่อไปหน่อย', 'เอาเรื่องอื่น', 'ทำตอนใหม่', 'แก้ตอน 17', 'ปิดตอน', a message that is only a path to a narration .wav, or any mention of absurd-cases / คดี… episodes."
+description: "End-to-end workflow for Nox's Thai absurd narrator shorts 'ชายคนนี้ … นั่นคือ[ข้อหา] เขาเลยโทรแจ้งตำรวจ' (police formula only, ≤30 s, low-poly 3D, 9:16; three.js/Remotion in /Users/noxhsxrk/projects/video/absurd-cases, Stable Audio Open foley with a shared SFX index, run in Claude Code on Nox's PC): idea → script → Fenrir voice → plan → shots → SFX → mix → render → QA → hand-off → cleanup. Use it for ANY work on this series, including short Thai requests such as 'ช่วยคิดตอนต่อไปหน่อย', 'เอาเรื่องอื่น', 'ทำตอนใหม่', 'แก้ตอน 17', 'ปิดตอน', a message that is only a path to a narration .wav, or any mention of absurd-cases / คดี… episodes."
 ---
 
 # absurd-shorts — ทำหนึ่งตอนตั้งแต่ไอเดียถึงไฟล์ส่ง
 
-คลิป absurd ผู้บรรยายคนเดียว ยาว ≤ 30 วิ 1080×1920 @ 30 fps ตัวละคร low-poly ออริจินัล งานทั้งหมดอยู่ที่ `C:\Claude\absurd-cases` (git ของ `github.com/noxhsxrk/absurd-cases`, public, branch main) และคุณรันคำสั่งบนเครื่องของ Nox ได้เองทั้งหมด: pnpm, Python, ffmpeg, GPU หนึ่งตัว
+**ตอนที่ผู้ต้องหาเป็นสินค้าที่ Nox จะปักตะกร้า (ขายของ / affiliate):** อ่านไฟล์นี้ให้จบ แล้วอ่าน `/Users/noxhsxrk/projects/video/absurd-affiliate-shorts/skill/absurd-affiliate-shorts/SKILL.md` ต่อ ข้อที่ไฟล์นั้นเขียนไว้ชนะไฟล์นี้
 
-**รันทุกบล็อกคำสั่งในไฟล์นี้ด้วย Bash tool จากรากของ repo** (`cd /c/Claude/absurd-cases`) คำสั่ง Python ที่อ่านหรือพิมพ์ภาษาไทยขึ้นต้นด้วย `PYTHONUTF8=1` (console ของเครื่องเป็น cp874) สคริปต์ยาวที่มี `'''` ให้เขียนลงไฟล์ใน scratchpad แล้วรันไฟล์ มีแค่ `Invoke-Item` ที่ใช้ PowerShell
+คลิป absurd ผู้บรรยายคนเดียว ยาว ≤ 30 วิ 1080×1920 @ 30 fps ตัวละคร low-poly ออริจินัล งานทั้งหมดอยู่ที่ `/Users/noxhsxrk/projects/video/absurd-cases` (git ของ `github.com/noxhsxrk/absurd-cases`, public, branch main) และคุณรันคำสั่งบนเครื่องของ Nox ได้เองทั้งหมด: pnpm, Python, ffmpeg และ GPU ของ Apple Silicon (MPS) ตั้ง venv ของ AI ครั้งแรกด้วย `bash tools/ai-sfx/setup_mac.sh`
+
+**รันทุกบล็อกคำสั่งในไฟล์นี้ด้วย Bash tool จากรากของ repo** (`cd /Users/noxhsxrk/projects/video/absurd-cases`) คำสั่ง Python ที่อ่านหรือพิมพ์ภาษาไทยขึ้นต้นด้วย `PYTHONUTF8=1` (Mac เป็น UTF-8 อยู่แล้ว ใส่ไว้ให้สคริปต์รันบน PC ได้เหมือนเดิม) สคริปต์ยาวที่มี `'''` ให้เขียนลงไฟล์ใน scratchpad แล้วรันไฟล์ เปิดไฟล์ให้ Nox ดูด้วย `open <path>`
 
 ไฟล์นี้คือ **แกน**: ลำดับงาน กฎที่ใช้อยู่ตอนนี้ และวิธีตรวจงานตัวเอง อ่านให้จบก่อนเริ่ม ไฟล์อ้างอิงข้างล่างเปิดเมื่อถึงขั้นนั้น **ถ้าไฟล์อ้างอิงขัดกับแกน ให้ยึดแกน**: มันย้ายมาจาก skill ฉบับเก่าแบบคำต่อคำ จึงมีกฎที่ถูกทับแล้วปนอยู่ (หัวไฟล์แต่ละไฟล์บอกว่าข้อไหน)
 
-**ทุก path ที่ขึ้นต้นด้วย `references/` ในไฟล์นี้หมายถึง `C:\Claude\absurd-cases\skill\absurd-shorts-study\references\`** ไม่ว่า skill จะถูกโหลดจากโฟลเดอร์ไหน (สำเนาที่ sync มาอาจมีแค่ `SKILL.md`) ถ้า `SKILL.md` ในโฟลเดอร์นั้นของ repo ใหม่กว่าฉบับที่คุณกำลังอ่าน ให้ยึดฉบับใน repo
+**ทุก path ที่ขึ้นต้นด้วย `references/` ในไฟล์นี้หมายถึง `/Users/noxhsxrk/projects/video/absurd-cases/skill/absurd-shorts-study/references/`** ไม่ว่า skill จะถูกโหลดจากโฟลเดอร์ไหน (สำเนาที่ sync มาอาจมีแค่ `SKILL.md`) ถ้า `SKILL.md` ในโฟลเดอร์นั้นของ repo ใหม่กว่าฉบับที่คุณกำลังอ่าน ให้ยึดฉบับใน repo
 
-| ไฟล์ใน `C:\Claude\absurd-cases\skill\absurd-shorts-study\references\` | เปิดเมื่อ |
+| ไฟล์ใน `/Users/noxhsxrk/projects/video/absurd-cases/skill/absurd-shorts-study/references/` | เปิดเมื่อ |
 |---|---|
 | `story.md` | คิดเรื่อง: เมนูโครงเรื่อง 8 แบบ มุกปิด 6 แบบ กฎการเล่าจากคอมเมนต์ของ Nox |
 | `staging_cheatsheet.md` | ก่อนวางคน ของ และกล้องทุกครั้ง: พิกัดของฉากสำเร็จรูป มุมกว้างของ 9:16 ซ้าย–ขวาของตัวละคร มุมกล้องที่ใช้ได้เลย |
@@ -21,7 +23,7 @@ description: "End-to-end workflow for Nox's Thai absurd narrator shorts 'ชา�
 | `sound.md` | รายละเอียดคลังเสียงและกฎมิกซ์ |
 | `voice_and_plan.md` | เฉพาะเมื่อเครื่องมือขั้น B แก้ไม่ได้ (การ์ดไม่มีจังหวะหยุด เทคยาวเกิน) หรือ Nox สั่งทำภาพก่อนมีเสียง |
 | `render_qa_close.md` | QA checklist เต็มก่อนส่ง (§7) และขั้นตอนปิดตอน (§8) |
-| `measured_reference.md`, `ref6_story_visual_production.md`, `ref6_clips\` | ประวัติ: สิ่งที่วัดจากช่องต้นฉบับ ไม่ต้องอ่านระหว่างทำตอน |
+| `measured_reference.md`, `ref6_story_visual_production.md`, `ref6_clips/` | ประวัติ: สิ่งที่วัดจากช่องต้นฉบับ ไม่ต้องอ่านระหว่างทำตอน |
 
 ก่อนเขียนช็อตครั้งแรกที่ทำซีรีส์นี้ อ่าน `episodes/absurd-cases/ref5_visual_notes.md` (เป้าคุณภาพภาพที่ Nox ใช้ตัดสิน ไม่ต้องอ่านตอนคิดเรื่อง) ส่วน `episodes/absurd-cases/series_bible.md` อ่านทุกครั้งที่คิดเรื่อง (จักรวาลของซีรีส์: ทุกตอนใช้ผู้ต้องหาและข้อหาอะไร ใครอยู่ห้องขังไหน)
 
@@ -106,19 +108,19 @@ description: "End-to-end workflow for Nox's Thai absurd narrator shorts 'ชา�
 ### B. เสียงเข้า — ข้อความที่เป็น path ของไฟล์ .wav คือสัญญาณให้ทำทั้งตอน
 
 ```
-python tools/voice_in.py N "<path ที่ Nox ส่ง>"
-PYTHONUTF8=1 tools/ai-sfx/.venv/Scripts/python.exe tools/ai-sfx/segments.py N 0.15
+python3 tools/voice_in.py N "<path ที่ Nox ส่ง>"
+tools/ai-sfx/.venv/bin/python tools/ai-sfx/segments.py N 0.15
 ```
 เขียน `episodes/absurd-cases/epN_script.json` โดยก๊อปโครงจากตอนล่าสุด: `lines[]` มี `id` = `epN-l001…`, `text`, `cards` = [[ข้อความการ์ด, คำเน้น], …] การ์ดละ 2–5 คำตามจังหวะลูกน้ำ คำเน้นคือส่วนหนึ่งของข้อความการ์ด (การ์ดปูเรื่องอย่าง "ชายคนนี้" ใส่ `""` ได้) และ `titleCard` ที่บรรทัดข้อหา แล้ว
 ```
-PYTHONUTF8=1 python tools/make_cuts.py N          # เทคใหม่หรือรัน segments ใหม่: เติม force เพื่อเขียนทับไฟล์จุดตัดเดิม
+PYTHONUTF8=1 python3 tools/make_cuts.py N          # เทคใหม่หรือรัน segments ใหม่: เติม force เพื่อเขียนทับไฟล์จุดตัดเดิม
 ```
 ดูตารางที่มันพิมพ์: ซ้ายคือที่ Whisper ได้ยิน ขวาคือการ์ด ต้องเป็นวลีเดียวกันทุกแถว (Whisper สะกดไทยเพี้ยนเป็นปกติ ให้ดูลำดับ) ถ้าจำนวนไม่เท่ากันมันจะหยุดและบอกวิธีแก้ จากนั้นแก้ `epN_gaps.txt` (ช่องเงียบก่อนแต่ละบรรทัด): ปกติ 0.2 วิ ก่อนบรรทัดที่ภาพต้องเล่าเงียบๆ ใส่ 0.5–1.05 วิ แล้วรันคำสั่ง `tighten_take.py` ที่ `make_cuts.py` พิมพ์ไว้ให้ ต้องไม่มีบรรทัด WARNING และพากย์ควรจบที่ ≤ 27 วิ ถ้าเกิน: ลดช่องปกติเป็น 0.15 ก่อน ถ้ายังเกินให้เร่งเทคตาม `references/voice_and_plan.md` (atempo) อย่าตัดคำในบทเอง จดคำที่ Whisper ถอดเพี้ยนไว้ใส่รายการส่งงานให้ Nox ฟังยืนยัน
 
 ### C. โครงตอน + แผนเวลา
 
 ```
-python tools/new_episode.py N
+python3 tools/new_episode.py N
 ```
 สร้างโฟลเดอร์ตอน (ทุกช็อตเป็น stub จนกว่าจะเขียน) ลงทะเบียน composition และก๊อป plan / premix / ตัวเจนเสียงจากตอนล่าสุด แล้วทำสามอย่าง:
 
@@ -136,7 +138,7 @@ python tools/new_episode.py N
 ```
 pnpm exec tsc --noEmit -p . 2>&1 | grep "AbsurdEpN"
 pnpm exec remotion render src/index.ts AbsurdEpN qa/epN/draft.mp4 --gl=angle --scale=0.3
-python tools/contact_sheet.py public/absurd-cases/epN/epN_timeline.json qa/epN/draft.mp4 qa/epN/sheet.png
+python3 tools/contact_sheet.py public/absurd-cases/epN/epN_timeline.json qa/epN/draft.mp4 qa/epN/sheet.png
 ```
 แล้ว **เปิดดูภาพ sheet ทุกแผ่นด้วย Read** (ไม่ดู = ไม่ได้ตรวจ) ถามทุกช็อตด้วย 8 ข้อ แล้วแก้ทุกข้อที่ตอบว่าไม่ ก่อนเรนเดอร์รอบถัดไป ออกจากขั้นนี้เมื่อทุกช็อตผ่านทั้ง 8 ข้อ:
 1. ปิดเสียงแล้วรู้ไหมว่าใครทำอะไรกับใคร
@@ -152,18 +154,18 @@ python tools/contact_sheet.py public/absurd-cases/epN/epN_timeline.json qa/epN/d
 
 ### E. เสียง
 
-1. ดูทั้งคลังครั้งเดียว: `PYTHONUTF8=1 python tools/sfx_index.py cues` (อย่า Read ไฟล์ index/usage ตรงๆ มันใหญ่มาก) แล้ว `PYTHONUTF8=1 python tools/sfx_index.py pull <cue …> --ep N` ตัวที่ใช้
-2. ที่ขาดจริงๆ: ใส่ใน `CUES` ของ `tools/ai-sfx/gen_sao_epN.py` → เติมคำอธิบายก่อน `PYTHONUTF8=1 python tools/sfx_index.py note <cue> <หมวด> "<ใช้ตอนไหน>"` (หมวดต้องเป็นชื่อหมวดที่ `cues` แสดง) → รันตัวเจนด้วย `tools/ai-sfx/.venv/Scripts/python.exe` (เบื้องหลัง ~1 นาที/เสียง) ตัวเจนจะอัปโหลดเข้าคลังและ commit + push ไฟล์ index เองตอนจบ ซึ่งเป็นเรื่องปกติ → `pull` มาใช้ เสียง UI อิเล็กทรอนิกส์ใช้ synth ใน premix ไม่ต้องเจน
-3. **วัดเสียงใหม่ก่อนใช้ เพราะคุณฟังไม่ได้**: `python tools/sfx_check.py public/absurd-cases/epN/sfx_sao/<cue>_r1.wav …` ดูความยาว % ช่วงที่มีเสียง จำนวน burst และความถี่พีก เสียงที่ควรต่อเนื่องแต่มีเสียงแค่ไม่กี่ % หรือเสียงที่ควรใสแต่พีกต่ำกว่า 150 Hz ให้ซ้อน synth หรือเจนใหม่ (ดู `fwh` / `crk` ใน `tools/premix_absurd_ep17.py`) เสียงไฟและเสียงน้ำเป็น noise โดยธรรมชาติ อย่าทิ้งเพราะค่า flatness สูง
+1. ดูทั้งคลังครั้งเดียว: `PYTHONUTF8=1 python3 tools/sfx_index.py cues` (อย่า Read ไฟล์ index/usage ตรงๆ มันใหญ่มาก) แล้ว `PYTHONUTF8=1 python3 tools/sfx_index.py pull <cue …> --ep N` ตัวที่ใช้
+2. ที่ขาดจริงๆ: ใส่ใน `CUES` ของ `tools/ai-sfx/gen_sao_epN.py` → เติมคำอธิบายก่อน `PYTHONUTF8=1 python3 tools/sfx_index.py note <cue> <หมวด> "<ใช้ตอนไหน>"` (หมวดต้องเป็นชื่อหมวดที่ `cues` แสดง) → รันตัวเจนด้วย `tools/ai-sfx/.venv/bin/python` (เบื้องหลัง ~1 นาที/เสียง) ตัวเจนจะอัปโหลดเข้าคลังและ commit + push ไฟล์ index เองตอนจบ ซึ่งเป็นเรื่องปกติ → `pull` มาใช้ เสียง UI อิเล็กทรอนิกส์ใช้ synth ใน premix ไม่ต้องเจน
+3. **วัดเสียงใหม่ก่อนใช้ เพราะคุณฟังไม่ได้**: `python3 tools/sfx_check.py public/absurd-cases/epN/sfx_sao/<cue>_r1.wav …` ดูความยาว % ช่วงที่มีเสียง จำนวน burst และความถี่พีก เสียงที่ควรต่อเนื่องแต่มีเสียงแค่ไม่กี่ % หรือเสียงที่ควรใสแต่พีกต่ำกว่า 150 Hz ให้ซ้อน synth หรือเจนใหม่ (ดู `fwh` / `crk` ใน `tools/premix_absurd_ep17.py`) เสียงไฟและเสียงน้ำเป็น noise โดยธรรมชาติ อย่าทิ้งเพราะค่า flatness สูง
 4. BGM: audio-studio `generate_audio` (music, BPM 96, ยาว = คลิป + 2 วิ, 3 เทค, prompt แนว light quirky deadpan comedy underscore: pizzicato, marimba, plucked bass, soft woodblock, sits under a narrator) ทุกเทคมีช่วงเว้นเงียบเป็นปกติ เลือกเทคที่เว้นสั้นสุด ก๊อปไป `public/absurd-cases/epN/bgm/bgm.wav` แล้ว `unload_models`
-5. `tools/premix_absurd_epN.py` ที่ก๊อปมายังอ้างเหตุการณ์ของตอนก่อน เขียนใหม่ทั้งช่วงระหว่าง `# ---- beds` กับ `OUT = ` (bed ต่อสถานที่ + เสียงตรงทุก `EV[...]` และทุกคัต) กับรายชื่อช่วงที่มันรายงานท้ายไฟล์ แล้วรัน `PYTHONUTF8=1 python tools/premix_absurd_epN.py` จนผ่าน: รวม −15 ±0.5 LUFS, LRA ≤ 5, พีก ≤ −1.5 dB และ **พากย์ดังกว่าเสียงอื่น ≥ 8 dB ในทุกช่วงที่มันรายงาน** ถ้าช่วงไหนต่ำ ลดเสียงที่ดังสุดของช่วงนั้นหรือลด `FX`
+5. `tools/premix_absurd_epN.py` ที่ก๊อปมายังอ้างเหตุการณ์ของตอนก่อน เขียนใหม่ทั้งช่วงระหว่าง `# ---- beds` กับ `OUT = ` (bed ต่อสถานที่ + เสียงตรงทุก `EV[...]` และทุกคัต) กับรายชื่อช่วงที่มันรายงานท้ายไฟล์ แล้วรัน `PYTHONUTF8=1 python3 tools/premix_absurd_epN.py` จนผ่าน: รวม −15 ±0.5 LUFS, LRA ≤ 5, พีก ≤ −1.5 dB และ **พากย์ดังกว่าเสียงอื่น ≥ 8 dB ในทุกช่วงที่มันรายงาน** ถ้าช่วงไหนต่ำ ลดเสียงที่ดังสุดของช่วงนั้นหรือลด `FX`
 
 ### F. เรนเดอร์จริง แล้วตรวจจากไฟล์จริง
 
 ```
-PYTHONUTF8=1 python tools/render_blur.py AbsurdEpN out/absurd-epN.mp4 audio=public/absurd-cases/epN/mix/epN_mix.wav     # ~10 นาที รันเบื้องหลัง
-PYTHONUTF8=1 python tools/qa_final.py N
-PYTHONUTF8=1 python tools/qa_strips.py N
+PYTHONUTF8=1 python3 tools/render_blur.py AbsurdEpN out/absurd-epN.mp4 audio=public/absurd-cases/epN/mix/epN_mix.wav     # ~10 นาที รันเบื้องหลัง
+PYTHONUTF8=1 python3 tools/qa_final.py N
+PYTHONUTF8=1 python3 tools/qa_strips.py N
 ```
 ไม่ใส่ `audio=` = ไฟล์เงียบ เปิดดูภาพ `qa/epN/final_*.png` **และ `strip_*.png` ทุกแผ่น** แผ่น strip คือเฟรมติดกันรอบทุกเหตุการณ์ ซึ่งเป็นที่เดียวที่เห็นว่า มือจมในตัวไหม ของกระทบโดนจริงไหม ส้อมถึงปากไหม ค้อนเคาะลงอะไร แขนที่ถือของเป็นของใคร ภาพย่อทุก 8 เฟรมมองไม่เห็นสิ่งพวกนี้ (EP17 เจอ 4 จุดในขั้นนี้หลังภาพย่อผ่านหมดแล้ว) เจออะไรให้แก้รวมกัน เช็กด้วยภาพนิ่ง แล้วเรนเดอร์ใหม่รอบเดียวและรัน QA ซ้ำ ทำซ้ำจนแผ่น strip สะอาด ถ้าหลังเรนเดอร์จริงสองรอบยังเหลือ ให้แก้ข้อที่หนักสุดแล้วบอกข้อที่เหลือในรายการส่งงาน สุดท้ายไล่ `references/render_qa_close.md` §7 หนึ่งรอบ ถ้า Nox ย้ายไฟล์คลิปออกจาก `out/` ไปแล้ว ให้ส่ง path ใหม่เป็นอาร์กิวเมนต์ที่สองของเครื่องมือ QA
 
@@ -216,3 +218,8 @@ EP<N> <ชื่อคดี> เสร็จแล้ว: <path เต็มข
 | รถวิ่งถอยหลัง / คนเดินทะลุประตู | รถหันหน้า local +x / ประตูไม่ได้เปิด | เช็กแกนก่อนตั้ง yaw และใช้ `doors` / `gates` ของ `Village` |
 | `plan.py` assert ว่าช็อตสั้นกว่า 12 เฟรม | จังหวะเงียบสั้นเกิน | เพิ่มช่องของบรรทัดถัดไปใน `epN_gaps.txt` แล้ว tighten ใหม่ หรือรวมช็อต |
 | เสียงเจนใหม่คะแนน CLAP ดีแต่ใช้ไม่ได้ | CLAP ไม่ได้วัดรูปร่างเสียง | วัดตามขั้น E ข้อ 3 |
+| คนลอดซี่กรงได้ "ครึ่งตัว" แต่ภาพดูเหมือนยืนหลังกรงเฉยๆ | กล้องเฉียงจากทางเดิน ซี่กรงพาดทั้งตัว | ตั้งกล้องเกือบขนานแนวซี่กรง (z ห่างแนวกรง ~0.3 ม. มองตามแกน x): ครึ่งในอยู่หลังซี่กรงถี่ ครึ่งนอกโล่ง (EP21) |
+| คนแบนเป็นกระดาษหายไปจากเฟรม (เห็นแค่เส้นบางๆ หรือไม่เห็นเลย) | กล้องมองเกือบขนานแกนบางของเขา (ตัวแบนตามแกนหน้า–หลัง ถ้าหันข้าง yaw π/2 แกนบางคือ x) | ให้แนวกล้องทำมุม ≥ 35° กับระนาบที่บาง เช่นมองเฉียงจากฝั่ง +x; ช็อตหน้าตรงตามแกน z ใช้ไม่ได้ (EP22) |
+| เข็มของมาตรวัดชี้ออกนอกหน้าปัด / จุดหมุนไม่อยู่ศูนย์ส่วนโค้ง | วาด texture ด้วย canvas (y ชี้ลง) แล้วเลื่อนแผ่นใน three (y ชี้ขึ้น) กลับเครื่องหมาย | ให้ `position` = จุดหมุน แล้วเลื่อนแผ่นขึ้น `H·(cy/h − 0.5)` (EP35 `Gauge`) เช็กด้วยภาพนิ่งตอนเข็มนิ่ง |
+| ของติดหน้า (น้ำตา แก้มแดง ปากบวม) ลอยห่างแก้ม เห็นช่องอากาศเวลามองเฉียง | หัว BOX เป็นทรงกระบอก 8 เหลี่ยม (r ≈ 12, ศูนย์ z 1.5) มีสันตรง x = 0 สองหน้าข้างเอียงไป 22.5° วางบนระนาบ z คงที่จึงลอย | วางตามผิวหน้า `z = 13.5 − (y − 13.5)/25 − 0.414·|x|` หมุน `rotation.y = ±0.3927` ปากใช้ทรงรีจมเข้าไปในหัว 2.2 ซม. ให้โผล่แค่ส่วนนูน (EP35 `FZ`) |
+| ของชิ้นเล็กที่ถืออยู่ (การ์ด สติกเกอร์) หายไปหลังกำปั้น หรือช็อตมองลงตรงเป็นจอดำ | กำปั้นกล่องกว้าง ~0.11 ม. ใหญ่กว่าของ; กล้องเหนือโต๊ะไปอยู่ในหัวคนที่ก้ม | วางเป้ามือห่างขอบของ ≥ 0.04 ม. และหลังระนาบของ (จับที่ปลาย ไม่ใช่กลาง); ของที่กำลังวางให้จับปลายด้านเดียว ห่างศูนย์ ≥ 0.12 ม.; กล้องมองลงสูงไม่เกิน ~0.42 ม. เหนือโต๊ะแล้วเพิ่ม fov แทน (EP36 `open`, `paste`) |
