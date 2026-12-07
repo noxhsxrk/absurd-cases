@@ -493,6 +493,28 @@
   "store": "sounds/tissue_pull/tissue_pull_r1_sao.wav"
  },
  {
+  "cue": "barrier_drop",
+  "rank": 1,
+  "path": "public/absurd-affiliate/ep2/sfx_sao/barrier_drop_r1.wav",
+  "engine": "sao",
+  "score": null,
+  "episode": "aff2",
+  "prompt": "Metal road barricade, slammed down onto pavement once, legs clattering, short rattle, hollow steel legs and a wooden plank on concrete, outdoor street, close, dry",
+  "target": "a metal barricade dropped on pavement",
+  "tags": [
+   "ambience",
+   "impact"
+  ],
+  "sha": "4b82a09766937e555218338b673ad1e64a38862e",
+  "local": true,
+  "sec": 1.5,
+  "sr": 44100,
+  "ch": 2,
+  "rms_db": -29.7,
+  "peak_db": -2.7,
+  "store": "sounds/barrier_drop/barrier_drop_r1_sao.wav"
+ },
+ {
   "cue": "boom_hit",
   "rank": 1,
   "path": "public/absurd-affiliate/ep2/sfx_sao/boom_hit_r1.wav",
@@ -601,6 +623,31 @@
   "store": "sounds/carton_open/carton_open_r1_sao.wav"
  },
  {
+  "cue": "conveyor_belt",
+  "rank": 1,
+  "path": "public/absurd-affiliate/ep2/sfx_sao/conveyor_belt_r1.wav",
+  "engine": "sao",
+  "score": null,
+  "episode": "aff2",
+  "prompt": "Airport security X-ray conveyor belt, starts with a soft clunk and rolls steadily, rollers turning under a rubber belt, rubber belt, metal rollers, low electric motor hum, close, dry",
+  "target": "a conveyor belt running",
+  "tags": [
+   "ambience",
+   "footsteps",
+   "impact",
+   "material",
+   "mechanical"
+  ],
+  "sha": "48fce9568ca6ae6692322a47c43c9242f6da526a",
+  "local": true,
+  "sec": 4.0,
+  "sr": 44100,
+  "ch": 2,
+  "rms_db": -30.9,
+  "peak_db": -1.0,
+  "store": "sounds/conveyor_belt/conveyor_belt_r1_sao.wav"
+ },
+ {
   "cue": "court_amb",
   "rank": 1,
   "path": "public/absurd-affiliate/ep2/sfx_sao/court_amb_r1.wav",
@@ -643,6 +690,28 @@
   "rms_db": -19.4,
   "peak_db": -1.0,
   "store": "sounds/crowd_gasp/crowd_gasp_r1_sao.wav"
+ },
+ {
+  "cue": "crowd_scramble",
+  "rank": 1,
+  "path": "public/absurd-affiliate/ep2/sfx_sao/crowd_scramble_r1.wav",
+  "engine": "sao",
+  "score": null,
+  "episode": "aff2",
+  "prompt": "Group of eight excited men, all shouting over each other at once and scrambling to grab the same thing, pushing and shuffling, no clear words, rowdy overlapping male shouts, cloth rustle, shoes on a wooden floor, indoor courtroom, medium distance",
+  "target": "a group of men shouting over each other",
+  "tags": [
+   "ambience",
+   "voice"
+  ],
+  "sha": "7e2e9d8040d2b6d462311845e1c8c141fa858537",
+  "local": true,
+  "sec": 3.0,
+  "sr": 44100,
+  "ch": 2,
+  "rms_db": -20.6,
+  "peak_db": -1.0,
+  "store": "sounds/crowd_scramble/crowd_scramble_r1_sao.wav"
  },
  {
   "cue": "cuff_click",
@@ -708,6 +777,50 @@
   "rms_db": -31.9,
   "peak_db": -1.0,
   "store": "sounds/gavel/gavel_r1_sao_ep8.wav"
+ },
+ {
+  "cue": "man_sigh",
+  "rank": 1,
+  "path": "public/absurd-affiliate/ep2/sfx_sao/man_sigh_r1.wav",
+  "engine": "sao",
+  "score": null,
+  "episode": "aff2",
+  "prompt": "Adult man, one long satisfied sigh of relief, breathing out slowly as he cools down, no words, warm breathy exhale, close, dry",
+  "target": "a man sighing with relief",
+  "tags": [
+   "voice"
+  ],
+  "sha": "3187298c20ed67d5cdaf363f578c0a0ed98cb619",
+  "local": true,
+  "sec": 2.0,
+  "sr": 44100,
+  "ch": 2,
+  "rms_db": -24.3,
+  "peak_db": -8.7,
+  "store": "sounds/man_sigh/man_sigh_r1_sao.wav"
+ },
+ {
+  "cue": "minifan_run",
+  "rank": 1,
+  "path": "public/absurd-affiliate/ep2/sfx_sao/minifan_run_r1.wav",
+  "engine": "sao",
+  "score": null,
+  "episode": "aff2",
+  "prompt": "Small handheld turbo fan with a tiny high-speed brushless motor, switched on, spins up in a quarter second, then blows a strong steady stream of air continuously, airy rushing wind with a light thin motor whirr, smooth and clean, close-up, dry, no background",
+  "target": "a small handheld electric fan blowing air",
+  "tags": [
+   "ambience",
+   "footsteps",
+   "mechanical"
+  ],
+  "sha": "23135e3e31aef2128f15418075605480152f5770",
+  "local": true,
+  "sec": 4.0,
+  "sr": 44100,
+  "ch": 2,
+  "rms_db": -28.5,
+  "peak_db": -6.9,
+  "store": "sounds/minifan_run/minifan_run_r1_sao.wav"
  },
  {
   "cue": "murmur",
@@ -923,6 +1036,374 @@
   "rms_db": -28.9,
   "peak_db": -0.9,
   "store": "sounds/tape_unroll/tape_unroll_r1_audioldm2_ep3.wav"
+ },
+ {
+  "cue": "alarm_bell",
+  "rank": 1,
+  "path": "public/absurd-affiliate/ep3/sfx_sao/alarm_bell_r1.wav",
+  "engine": "sao",
+  "score": null,
+  "episode": "aff3",
+  "prompt": "A vintage mechanical twin-bell alarm clock ringing loudly and continuously, fast metallic hammer rattling between two brass bells, close foley, dry room.",
+  "target": "a mechanical twin bell alarm clock ringing",
+  "tags": [
+   "ambience",
+   "tonal"
+  ],
+  "sha": "58f75cac9ea8ddbb1047cf6d1021d1751626b099",
+  "local": true,
+  "sec": 5.0,
+  "sr": 44100,
+  "ch": 2,
+  "rms_db": -17.3,
+  "peak_db": -1.0,
+  "store": "sounds/alarm_bell/alarm_bell_r1_sao.wav"
+ },
+ {
+  "cue": "boom_hit",
+  "rank": 1,
+  "path": "public/absurd-affiliate/ep3/sfx_sao/boom_hit_r1.wav",
+  "engine": "sao",
+  "score": null,
+  "episode": "aff3",
+  "prompt": "",
+  "target": "one deep dramatic drum boom, cinematic impact with a long low rumbling tail, movie trailer hit",
+  "tags": [
+   "impact"
+  ],
+  "sha": "13551389cce11cd5c4ee3956026f3aab87832ea1",
+  "local": true,
+  "sec": 3.0,
+  "sr": 16000,
+  "ch": 1,
+  "rms_db": -15.8,
+  "peak_db": -1.8,
+  "store": "sounds/boom_hit/boom_hit_r1_sao_epaff1.wav"
+ },
+ {
+  "cue": "breath_in",
+  "rank": 1,
+  "path": "public/absurd-affiliate/ep3/sfx_sao/breath_in_r1.wav",
+  "engine": "sao",
+  "score": null,
+  "episode": "aff3",
+  "prompt": "a man takes a slow deep breath of fresh air through the nose then exhales softly, close up",
+  "target": "a man taking a deep breath",
+  "tags": [
+   "voice"
+  ],
+  "sha": "5663cc28365365ab9cf52e9bbc687e202b9dbe86",
+  "local": true,
+  "sec": 3.0,
+  "sr": 16000,
+  "ch": 1,
+  "rms_db": -20.2,
+  "peak_db": -0.9,
+  "store": "sounds/breath_in/breath_in_r1_audioldm2_ep3.wav"
+ },
+ {
+  "cue": "cable_cinch",
+  "rank": 1,
+  "path": "public/absurd-affiliate/ep3/sfx_sao/cable_cinch_r1.wav",
+  "engine": "sao",
+  "score": null,
+  "episode": "aff3",
+  "prompt": "A rubber network cable whipped and wrapped tightly around plastic rods, quick rubbery swish and squeak, then a tight cinch, close foley.",
+  "target": "a cable being pulled tight and wrapped",
+  "tags": [
+   "cartoon",
+   "material"
+  ],
+  "sha": "9c466bbcae88d46fa9fd8ce007d2b50a6fa23f7b",
+  "local": true,
+  "sec": 2.0,
+  "sr": 44100,
+  "ch": 2,
+  "rms_db": -27.4,
+  "peak_db": -1.0,
+  "store": "sounds/cable_cinch/cable_cinch_r1_sao.wav"
+ },
+ {
+  "cue": "crowd_gasp",
+  "rank": 1,
+  "path": "public/absurd-affiliate/ep3/sfx_sao/crowd_gasp_r1.wav",
+  "engine": "sao",
+  "score": null,
+  "episode": "aff3",
+  "prompt": "A large crowd gasps in shock all at once, one sharp collective intake of breath, outdoor, no music.",
+  "target": "a crowd of people gasping in shock",
+  "tags": [
+   "ambience",
+   "voice"
+  ],
+  "sha": "2dbeaaf155a82a78960a73567840ca3fca3a2095",
+  "local": true,
+  "sec": 2.0,
+  "sr": 44100,
+  "ch": 2,
+  "rms_db": -19.4,
+  "peak_db": -1.0,
+  "store": "sounds/crowd_gasp/crowd_gasp_r1_sao.wav"
+ },
+ {
+  "cue": "cuffs",
+  "rank": 1,
+  "path": "public/absurd-affiliate/ep3/sfx_sao/cuffs_r1.wav",
+  "engine": "sao",
+  "score": 0.4296,
+  "episode": "aff3",
+  "prompt": "Metal handcuffs ratcheting and clicking shut, close foley, crisp.",
+  "target": "handcuffs clicking shut",
+  "tags": [
+   "mechanical",
+   "police"
+  ],
+  "sha": "ed747afad0665a578fa0bcd21be15074d89282c2",
+  "local": true,
+  "sec": 2.0,
+  "sr": 44100,
+  "ch": 2,
+  "rms_db": -30.5,
+  "peak_db": -1.0,
+  "store": "sounds/cuffs/cuffs_r1_sao_ep8.wav"
+ },
+ {
+  "cue": "dial_beeps",
+  "rank": 1,
+  "path": "public/absurd-affiliate/ep3/sfx_sao/dial_beeps_r1.wav",
+  "engine": "sao",
+  "score": null,
+  "episode": "aff3",
+  "prompt": "a digital counter beeping rapidly, rising electronic beeps",
+  "target": "fast electronic beeps",
+  "tags": [
+   "mechanical"
+  ],
+  "sha": "e09c7c20947cdbee1551b5bb048cbaeb17867dd7",
+  "local": true,
+  "sec": 2.0,
+  "sr": 16000,
+  "ch": 1,
+  "rms_db": -26.3,
+  "peak_db": -0.9,
+  "store": "sounds/dial_beeps/dial_beeps_r1_audioldm2_ep7.wav"
+ },
+ {
+  "cue": "lamp_click",
+  "rank": 1,
+  "path": "public/absurd-affiliate/ep3/sfx_sao/lamp_click_r1.wav",
+  "engine": "sao",
+  "score": 0.4658,
+  "episode": "aff3",
+  "prompt": "A metal desk lamp switch clicked on, single sharp click, close foley.",
+  "target": "a desk lamp switch clicking on",
+  "tags": [
+   "mechanical"
+  ],
+  "sha": "6891955458b0690b5731d03034cc96d96a3fc548",
+  "local": true,
+  "sec": 1.5,
+  "sr": 44100,
+  "ch": 2,
+  "rms_db": -38.3,
+  "peak_db": -1.0,
+  "store": "sounds/lamp_click/lamp_click_r1_sao_ep8.wav"
+ },
+ {
+  "cue": "paper_unroll",
+  "rank": 1,
+  "path": "public/absurd-affiliate/ep3/sfx_sao/paper_unroll_r1.wav",
+  "engine": "sao",
+  "score": null,
+  "episode": "aff3",
+  "prompt": "",
+  "target": "",
+  "tags": [
+   "material"
+  ],
+  "sha": "ebb184637d604a6f860d30e87fd54fe0fdf1868e",
+  "local": true,
+  "sec": 2.0,
+  "sr": 44100,
+  "ch": 2,
+  "store": "sounds/paper_unroll/paper_unroll_r1_sao_ep30.wav"
+ },
+ {
+  "cue": "phone_taps",
+  "rank": 1,
+  "path": "public/absurd-affiliate/ep3/sfx_sao/phone_taps_r1.wav",
+  "engine": "sao",
+  "score": 0.2075,
+  "episode": "aff3",
+  "prompt": "Fingers tapping on a smartphone touchscreen three times, then a call ringing tone starts.",
+  "target": "tapping on a phone screen",
+  "tags": [
+   "ambience",
+   "tonal"
+  ],
+  "sha": "19dfbe55354fc9f9d36ee2e092403fee2e1a6961",
+  "local": true,
+  "sec": 2.0,
+  "sr": 44100,
+  "ch": 2,
+  "rms_db": -33.3,
+  "peak_db": -1.0,
+  "store": "sounds/phone_taps/phone_taps_r1_sao_ep8.wav"
+ },
+ {
+  "cue": "radio_squelch",
+  "rank": 1,
+  "path": "public/absurd-affiliate/ep3/sfx_sao/radio_squelch_r1.wav",
+  "engine": "sao",
+  "score": null,
+  "episode": "aff3",
+  "prompt": "",
+  "target": "police radio squelch beep with short static burst",
+  "tags": [
+   "mechanical",
+   "police"
+  ],
+  "sha": "718f1d225113f0ec7912f2067ab1063fd2920507",
+  "local": true,
+  "sec": 1.5,
+  "sr": 16000,
+  "ch": 1,
+  "rms_db": -12.2,
+  "peak_db": -0.0,
+  "store": "sounds/radio_squelch/radio_squelch_r1_sao_epaff1.wav"
+ },
+ {
+  "cue": "room_tone",
+  "rank": 1,
+  "path": "public/absurd-affiliate/ep3/sfx_sao/room_tone_r1.wav",
+  "engine": "sao",
+  "score": 0.1514,
+  "episode": "aff3",
+  "prompt": "Interrogation room tone, fluorescent tube light buzzing, quiet, slight air conditioner hum.",
+  "target": "a quiet room with a fluorescent light hum",
+  "tags": [
+   "ambience",
+   "tonal"
+  ],
+  "sha": "dc64c2f51d66fb37e39119220dd82c276147b3d1",
+  "local": true,
+  "sec": 6.0,
+  "sr": 44100,
+  "ch": 2,
+  "rms_db": -17.6,
+  "peak_db": -1.0,
+  "store": "sounds/room_tone/room_tone_r1_sao_ep8.wav"
+ },
+ {
+  "cue": "stamp",
+  "rank": 1,
+  "path": "public/absurd-affiliate/ep3/sfx_sao/stamp_r1.wav",
+  "engine": "sao",
+  "score": 0.1469,
+  "episode": "aff3",
+  "prompt": "A rubber stamp thumped hard onto paper on a wooden desk, single thud.",
+  "target": "a rubber stamp thumping on paper",
+  "tags": [
+   "impact",
+   "material"
+  ],
+  "sha": "3dfa8cda5f64580ed214b73f1c69f6c8453a3a0b",
+  "local": true,
+  "sec": 1.5,
+  "sr": 44100,
+  "ch": 2,
+  "rms_db": -27.6,
+  "peak_db": -1.0,
+  "store": "sounds/stamp/stamp_r1_sao_ep8.wav"
+ },
+ {
+  "cue": "swat_indoor",
+  "rank": 1,
+  "path": "public/absurd-affiliate/ep3/sfx_sao/swat_indoor_r1.wav",
+  "engine": "sao",
+  "score": null,
+  "episode": "aff3",
+  "prompt": "A police tactical team in heavy boots rushes into a small bedroom, fast stomping footsteps on a wooden floor, gear rattling, indoor.",
+  "target": "a group of people in boots rushing into a room",
+  "tags": [
+   "ambience",
+   "footsteps",
+   "police"
+  ],
+  "sha": "5e3273479b77c5779d0b70fd39dce61a4256f6a9",
+  "local": true,
+  "sec": 3.0,
+  "sr": 44100,
+  "ch": 2,
+  "rms_db": -26.1,
+  "peak_db": -1.0,
+  "store": "sounds/swat_indoor/swat_indoor_r1_sao.wav"
+ },
+ {
+  "cue": "table_slam",
+  "rank": 1,
+  "path": "public/absurd-affiliate/ep3/sfx_sao/table_slam_r1.wav",
+  "engine": "sao",
+  "score": null,
+  "episode": "aff3",
+  "prompt": "A man slams his open palm hard on a metal interrogation table once, loud flat bang, small rattle of objects, close.",
+  "target": "a hand slamming on a metal table",
+  "tags": [
+   "impact"
+  ],
+  "sha": "fc044351b23eed993daa5cca72465f1e6d7ea886",
+  "local": true,
+  "sec": 1.5,
+  "sr": 44100,
+  "ch": 2,
+  "rms_db": -25.6,
+  "peak_db": -1.0,
+  "store": "sounds/table_slam/table_slam_r1_sao.wav"
+ },
+ {
+  "cue": "usb_plug",
+  "rank": 1,
+  "path": "public/absurd-affiliate/ep3/sfx_sao/usb_plug_r1.wav",
+  "engine": "sao",
+  "score": null,
+  "episode": "aff3",
+  "prompt": "Small plastic USB plug, pushed into a wall charger with one short firm click, hard plastic and metal contact, close-up, dry, quiet room",
+  "target": "a usb plug clicking into a charger",
+  "tags": [
+   "ambience",
+   "mechanical"
+  ],
+  "sha": "e3f531419fa80e439e74a15c53cb5a20fbeea15c",
+  "local": true,
+  "sec": 1.0,
+  "sr": 48000,
+  "ch": 1,
+  "rms_db": -36.0,
+  "peak_db": -2.4,
+  "store": "sounds/usb_plug/usb_plug_r1_sao_ep38.wav"
+ },
+ {
+  "cue": "village_amb",
+  "rank": 1,
+  "path": "public/absurd-affiliate/ep3/sfx_sao/village_amb_r1.wav",
+  "engine": "sao",
+  "score": 0.2198,
+  "episode": "aff3",
+  "prompt": "Quiet residential neighbourhood street in Thailand on a sunny afternoon, birds chirping, a distant motorbike passing, light breeze, field recording, no music.",
+  "target": "a quiet residential street in the afternoon with birds",
+  "tags": [
+   "ambience",
+   "mechanical",
+   "nature"
+  ],
+  "sha": "6dd61edc57861a6500d7c486b9d717a8de0116c6",
+  "local": true,
+  "sec": 10.0,
+  "sr": 44100,
+  "ch": 2,
+  "rms_db": -23.5,
+  "peak_db": -1.0,
+  "store": "sounds/village_amb/village_amb_r1_sao_ep8.wav"
  },
  {
   "cue": "cable_cinch",
@@ -35741,6 +36222,90 @@
   "rms_db": -27.6,
   "peak_db": -3.0,
   "store": "sounds/minifan_run/minifan_run_r2_sao.wav"
+ },
+ {
+  "cue": "bush_rustle",
+  "rank": 1,
+  "path": "tools/ai-sfx/out_sao_aff3/bush_rustle_r1.wav",
+  "engine": "sao",
+  "score": null,
+  "episode": null,
+  "prompt": "Leafy garden bush, a person suddenly pops up out of it, one quick burst of rustling leaves and twigs, then a few leaves settle, dense green leaves, thin twigs, crisp and dry, outdoor park, close, dry",
+  "target": "a bush rustling as someone pops out",
+  "tags": [
+   "cartoon"
+  ],
+  "sha": "9b7da367db2f1e2777f8bbd9296c320e87ecbb0b",
+  "local": false,
+  "sec": 2.0,
+  "sr": 44100,
+  "ch": 2,
+  "rms_db": -30.4,
+  "peak_db": -6.1,
+  "store": "sounds/bush_rustle/bush_rustle_r1_sao.wav"
+ },
+ {
+  "cue": "bush_rustle",
+  "rank": 2,
+  "path": "tools/ai-sfx/out_sao_aff3/bush_rustle_r2.wav",
+  "engine": "sao",
+  "score": null,
+  "episode": null,
+  "prompt": "Leafy garden bush, a person suddenly pops up out of it, one quick burst of rustling leaves and twigs, then a few leaves settle, dense green leaves, thin twigs, crisp and dry, outdoor park, close, dry",
+  "target": "a bush rustling as someone pops out",
+  "tags": [
+   "cartoon"
+  ],
+  "sha": "c1e18add39c6c74a2e5d3f200ef8377cb60447e5",
+  "local": false,
+  "sec": 2.0,
+  "sr": 44100,
+  "ch": 2,
+  "rms_db": -28.6,
+  "peak_db": -1.0,
+  "store": "sounds/bush_rustle/bush_rustle_r2_sao.wav"
+ },
+ {
+  "cue": "newspaper_snap",
+  "rank": 1,
+  "path": "tools/ai-sfx/out_sao_aff3/newspaper_snap_r1.wav",
+  "engine": "sao",
+  "score": null,
+  "episode": null,
+  "prompt": "Large broadsheet newspaper held open in two hands, snapped down sharply in one move, a crisp paper crackle and flap, thin dry newsprint, close-up, dry",
+  "target": "a newspaper snapped down",
+  "tags": [
+   "material"
+  ],
+  "sha": "74820cc1048349356e44b6580d91326b777e997d",
+  "local": false,
+  "sec": 1.5,
+  "sr": 44100,
+  "ch": 2,
+  "rms_db": -37.3,
+  "peak_db": -5.4,
+  "store": "sounds/newspaper_snap/newspaper_snap_r1_sao.wav"
+ },
+ {
+  "cue": "newspaper_snap",
+  "rank": 2,
+  "path": "tools/ai-sfx/out_sao_aff3/newspaper_snap_r2.wav",
+  "engine": "sao",
+  "score": null,
+  "episode": null,
+  "prompt": "Large broadsheet newspaper held open in two hands, snapped down sharply in one move, a crisp paper crackle and flap, thin dry newsprint, close-up, dry",
+  "target": "a newspaper snapped down",
+  "tags": [
+   "material"
+  ],
+  "sha": "95bf1fa8445f7c904c8795f5555cbda8dcab149c",
+  "local": false,
+  "sec": 1.5,
+  "sr": 44100,
+  "ch": 2,
+  "rms_db": -38.5,
+  "peak_db": -6.4,
+  "store": "sounds/newspaper_snap/newspaper_snap_r2_sao.wav"
  },
  {
   "cue": "applause",
