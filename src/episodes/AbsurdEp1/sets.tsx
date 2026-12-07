@@ -81,7 +81,7 @@ const daySky = () => tex('day-sky', 256, 256, (g) => {
   g.fillStyle = '#9AA3A2'; for (let i = 0; i < 7; i++) { const x = i * 38 - 6, hh = 50 + hash(i + 4) * 70; g.fillRect(x, 256 - hh, 34, hh); }
   g.fillStyle = 'rgba(150,156,150,0.35)'; for (let i = 0; i < 9; i++) { g.beginPath(); g.ellipse(hash(i) * 256, 120 + hash(i * 3) * 80, 40, 14, 0, 0, Math.PI * 2); g.fill(); }
 });
-export type BedroomState = {t: number; lamp: number; hideClock?: boolean; made?: boolean; ceiling?: boolean; swarm?: number; door?: number; hideN?: boolean; hideS?: boolean; day?: number; open?: number};
+export type BedroomState = {t: number; lamp: number; hideClock?: boolean; made?: boolean; ceiling?: boolean; swarm?: number; door?: number; hideN?: boolean; hideS?: boolean; day?: number; open?: number; /** no lamp on the nightstand (EP38: the only lamp is the product) */ hideLamp?: boolean};
 export const Bedroom: React.FC<{st: BedroomState}> = ({st}) => {
   const wall = paint('bed-wall', '#B9D1C6', [2, 1], 0.12), floor = planks('bed-floor', '#B07A4E', '#A5714A', [2.5, 2.5]);
   const ceil = paint('bed-ceil', '#E9E7E0', [1, 1], 0.0);
@@ -108,8 +108,8 @@ export const Bedroom: React.FC<{st: BedroomState}> = ({st}) => {
       {/* nightstand + lamp + clock + water glass */}
       <Bx p={[1.17, 0.27, -1.9]} s={[0.48, 0.54, 0.42]} m={woodL} />
       <Bx p={[1.17, 0.3, -1.685]} s={[0.4, 0.02, 0.01]} m={M('#5A3A22', 0.6)} cast={false} />
-      <mesh castShadow position={[1.1, 0.6, -1.95]} material={M('#3B3F46', 0.4, 0.5)}><cylinderGeometry args={[0.05, 0.07, 0.12, 12]} /></mesh>
-      <mesh position={[1.1, 0.78, -1.95]} material={lampShade}><cylinderGeometry args={[0.1, 0.15, 0.2, 18, 1, true]} /></mesh>
+      {!st.hideLamp && <><mesh castShadow position={[1.1, 0.6, -1.95]} material={M('#3B3F46', 0.4, 0.5)}><cylinderGeometry args={[0.05, 0.07, 0.12, 12]} /></mesh>
+      <mesh position={[1.1, 0.78, -1.95]} material={lampShade}><cylinderGeometry args={[0.1, 0.15, 0.2, 18, 1, true]} /></mesh></>}
       {st.lamp > 0.02 && <><pointLight position={[1.1, 0.8, -1.95]} color="#FFC27A" intensity={st.lamp * 3.2} distance={5} decay={1.7} castShadow shadow-mapSize={[1024, 1024]} shadow-bias={-0.002} />
         <Glow p={[1.1, 0.8, -1.95]} c="#FFC27A" s={0.9} o={0.5 * st.lamp} /></>}
       {!st.hideClock && <><Bx p={[1.3, 0.585, -1.82]} s={[0.12, 0.07, 0.05]} m={M('#24262B', 0.4)} />
@@ -144,7 +144,8 @@ export const Bedroom: React.FC<{st: BedroomState}> = ({st}) => {
         <Bx p={[0.43, 1.02, 0]} s={[0.86, 2.04, 0.04]} m={M('#8C5B37', 0.6)} />
         <Bx p={[0.75, 1.0, 0.04]} s={[0.1, 0.03, 0.05]} m={M('#C9CDD2', 0.3, 0.8)} cast={false} />
       </group>
-      {(st.door ?? 0) > 0.05 && <mesh position={[2.11, 1.02, 1.2]} rotation={[0, -Math.PI / 2, 0]} material={MB('#FFE6B0')}><planeGeometry args={[0.84, 2.0]} /></mesh>}
+      {/* the lit doorway: just inside the east wall plane (x 2.1) — behind it, it never showed and the door opened onto wall */}
+      {(st.door ?? 0) > 0.05 && <mesh position={[2.092, 1.02, 1.2]} rotation={[0, -Math.PI / 2, 0]} material={MB('#FFE6B0')}><planeGeometry args={[0.84, 2.04]} /></mesh>}
       <Bx p={[2.095, 1.2, 0.62]} s={[0.01, 0.12, 0.08]} m={M('#F7F7F3', 0.5)} cast={false} />
       {/* wall dressing */}
       <mesh position={[2.09, 1.55, -0.6]} rotation={[0, -Math.PI / 2, 0]} material={new THREE.MeshStandardMaterial({map: calendar(), roughness: 0.9})}><planeGeometry args={[0.32, 0.4]} /></mesh>
