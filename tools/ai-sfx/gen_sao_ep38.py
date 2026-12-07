@@ -11,6 +11,9 @@ def log(*a):
     s = ' '.join(str(x) for x in a); print(s, flush=True); LOG.write(s + '\n'); LOG.flush()
 
 CUES = [  # cue, seconds, CLAP target, prompt — only what `sfx_index.py search` cannot find
+    ('net_throw', 2.0, 'a fishing cast net thrown and landing', 'Weighted fishing cast net, thrown with one wide whoosh, opening in the air, then landing with a soft patter of small lead weights, nylon mesh, small lead sinkers, indoor room, close, dry'),
+    ('usb_plug', 1.0, 'a usb plug clicking into a charger', 'Small plastic USB plug, pushed into a wall charger with one short firm click, hard plastic and metal contact, close-up, dry, quiet room'),
+    ('underwater_bed', 10.0, 'calm underwater ambience with bubbles', 'Underwater ambience, slow muffled water movement with gentle small bubbles rising, continuous and calm, soft, deep, low-passed water, submerged hydrophone recording, wide'),
 ]
 
 NEG = 'low quality, distorted, music, speech, singing'
