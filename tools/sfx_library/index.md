@@ -1,6 +1,6 @@
 # คลังเสียง absurd-cases (SFX library)
 
-1741 ไฟล์ (1741 อยู่บนคลัง GitHub, 632 อยู่ในเครื่อง) · 252 เสียง · สร้างใหม่: `python3 tools/sfx_index.py build` · ค้น: `python3 tools/sfx_index.py search <คำ>` (ไทยก็ได้)
+1796 ไฟล์ (1796 อยู่บนคลัง GitHub, 671 อยู่ในเครื่อง) · 256 เสียง · สร้างใหม่: `python3 tools/sfx_index.py build` · ค้น: `python3 tools/sfx_index.py search <คำ>` (ไทยก็ได้)
 
 ## วิธีใช้
 
@@ -32,8 +32,8 @@
 | **air_drift** | ลมอ่อนข้างหน้าต่าง ฉากสูดอากาศ เช้าสงบ |  | ☁ `sounds/air_drift/air_drift_r1_audioldm2_ep3.wav` | sao · 3.0 ·  | 7 |
 | **car_pass** | รถวิ่งผ่านเร็วหนึ่งคัน ฉากริมถนน/ข้ามถนน (วางทับ bed) | EP15 wide, EP6 cars | ☁ `sounds/car_pass/car_pass_r1_audioldm2_ep6.wav` | sao · 2.5 ·  | 5 |
 | **cell_hum** | ทางเดินคุกคอนกรีต พัดลมระบายอากาศ น้ำหยด | EP10 bed box→guardsNet, EP7 bed cell18→prisonTop, EP9 bed darkCell→release | ☁ `sounds/cell_hum/cell_hum_r1_sao_ep10.wav` | sao · 6.0 ·  | 17 |
-| **court_amb** | ห้องพิจารณาคดี เสียงพึมพำ กระดาษ เก้าอี้ลั่น (ตัวหลักของศาล) | EP10 bed court→box, EP8b bed court→vest, EP9 bed court→darkCell | `public/absurd-affiliate/ep2/sfx_sao/court_amb_r1.wav` | sao · 6.0 · 0.02 | 21 |
-| **court_room** | ศาลรุ่นเก่า AudioLDM2 ใช้เมื่อ court_amb ไม่เข้า | EP6 bed courtIn→cellPush, EP7 bed court→cell18, EP8 bed court→vest | `public/absurd-cases/ep28/sfx_sao/court_room_r1.wav` | sao · 6.0 ·  | 10 |
+| **court_amb** | ห้องพิจารณาคดี เสียงพึมพำ กระดาษ เก้าอี้ลั่น (ตัวหลักของศาล) | EP10 bed court→box, EP8b bed court→vest, EP9 bed court→darkCell | `public/absurd-affiliate/ep2/sfx_sao/court_amb_r1.wav` | sao · 6.0 · 0.02 | 22 |
+| **court_room** | ศาลรุ่นเก่า AudioLDM2 ใช้เมื่อ court_amb ไม่เข้า | EP6 bed courtIn→cellPush, EP7 bed court→cell18, EP8 bed court→vest | `public/absurd-affiliate/ep4/sfx_sao/court_room_r1.wav` | sao · 6.0 ·  | 11 |
 | **crickets** | จิ้งหรีดกลางคืน นอกบ้าน/หน้าบ้านดึก | EP10 bed …→lastLight | `public/absurd-affiliate/ep1/sfx_sao/crickets_r1.wav` | sao · 10.0 ·  | 17 |
 | **fan_hum** | พัดลมเปิดแรงสุด เสียงมอเตอร์+ใบพัด เป็น bed ในห้อง | EP20 fan, EP5 bed fan19→report | `public/absurd-cases/ep20/sfx_sao/fan_hum_r1.wav` | sao · 6.0 ·  | 7 |
 | **fire_crackle** | เปลวไฟเล็กลุกนิ่งๆ มีเสียงแตกเปาะเบาๆ วางเป็นพื้นตลอดช่วงที่มีไฟในฉาก | EP17, EP20, EP25 door | ☁ `sounds/fire_crackle/fire_crackle_r1_sao.wav` | sao · 5.0 · 0.28 | 9 |
@@ -42,16 +42,16 @@
 | **morning_birds** | นกร้องตอนเช้า หน้าบ้าน/หมู่บ้าน | EP12 bed …→court, EP9 bed …→interro, EP9 bed …→newMirror | `public/absurd-affiliate/ep1/sfx_sao/morning_birds_r1.wav` | sao · 8.0 ·  | 14 |
 | **murmur** | เสียงพึมพำฝูงคน รุ่นเก่า (ศาล/ฝูงชน) | EP16 court, EP17 court, EP18 gavel, EP19, EP31 step | `public/absurd-affiliate/ep2/sfx_sao/murmur_r1.wav` | sao · 10.0 ·  | 11 |
 | **night_kitchen** | ครัวเงียบตอนดึก จิ้งหรีดไกลๆ |  | `public/absurd-affiliate/ep1/sfx_sao/night_kitchen_r1.wav` | sao · 8.0 ·  | 6 |
-| **night_quiet** | กลางคืนเงียบ รุ่นเก่า | EP10 bed …→interro | ☁ `sounds/night_quiet/night_quiet_r1_sao_ep10.wav` | sao · 10.0 ·  | 19 |
+| **night_quiet** | กลางคืนเงียบ รุ่นเก่า | EP10 bed …→interro | `public/absurd-affiliate/ep4/sfx_sao/night_quiet_r1.wav` | sao · 10.0 ·  | 20 |
 | **noon_amb** | เที่ยงร้อนป้ายรถเมล์ จักจั่นดัง รถผ่าน (ตัวหลักของกลางวันร้อน) | EP8b bed vest→report | `public/absurd-affiliate/ep2/sfx_sao/noon_amb_r1.wav` | sao · 10.0 · 0.18 | 6 |
 | **noon_cicadas** | จักจั่นเที่ยงร้อน รุ่น AudioLDM2 | EP8 bed sun→report | `public/absurd-cases/ep40/sfx_sao/noon_cicadas_r1.wav` | sao · 8.0 ·  | 5 |
 | **outdoor_prison** | ลานโล่งหน้าอาคาร ลมเบา นกไกลๆ (หน้าคุก/หน้าสถานที่ราชการ) | EP10 bed release→jobHunt, EP6 bed prisonFront→notice, EP8 bed vest→sun, EP9 bed release→ringLive | ☁ `sounds/outdoor_prison/outdoor_prison_r1_sao_ep10.wav` | sao · 6.0 ·  | 13 |
 | **prison_hall** | ทางเดินคุก รุ่นเก่า | EP10 bed guardsNet→release | ☁ `sounds/prison_hall/prison_hall_r1_sao_ep10.wav` | sao · 8.0 ·  | 18 |
 | **room_hum** | ห้องสอบสวน ไฟนีออนหึ่ง รุ่น AudioLDM2 | EP10 bed interro→court, EP7 bed interro→court, EP8 bed interro→court, EP9 bed interro→court | ☁ `sounds/room_hum/room_hum_r1_sao_ep10.wav` | sao · 6.0 ·  | 13 |
-| **room_tone** | ห้องสอบสวน ไฟนีออน+แอร์เบาๆ (ตัวหลักของห้องสอบสวน) | EP8b bed interro→court, EP9 bed ringLive→newMirror | `public/absurd-affiliate/ep1/sfx_sao/room_tone_r1.wav` | sao · 6.0 · 0.15 | 23 |
+| **room_tone** | ห้องสอบสวน ไฟนีออน+แอร์เบาๆ (ตัวหลักของห้องสอบสวน) | EP8b bed interro→court, EP9 bed ringLive→newMirror | `public/absurd-affiliate/ep1/sfx_sao/room_tone_r1.wav` | sao · 6.0 · 0.15 | 24 |
 | **sea_waves** | ทะเลเปิดกลางคืน คลื่นเบาๆ กระทบแพ/ทุ่น (เสียงพื้นฉากกลางทะเล) |  | ☁ `sounds/sea_waves/sea_waves_r1_sao.wav` | sao · 8.0 · 0.21 | 5 |
 | **seagulls** | นกนางนวลร้องเหนือทะเลตอนรุ่งเช้า คลื่นไกลๆ |  | ☁ `sounds/seagulls/seagulls_r1_sao.wav` | sao · 6.0 · 0.32 | 5 |
-| **sleigh_bells** | กระดิ่งเลื่อนกรุ๊งกริ๊งต่อเนื่อง บรรยากาศขั้วโลก/คริสต์มาส (EP30) | EP36 flip | `public/absurd-cases/ep30/sfx_sao/sleigh_bells_r1.wav` | sao · 8.0 ·  | 2 |
+| **sleigh_bells** | กระดิ่งเลื่อนกรุ๊งกริ๊งต่อเนื่อง บรรยากาศขั้วโลก/คริสต์มาส (EP30) | EP36 flip, AFF EP4 door | `public/absurd-affiliate/ep4/sfx_sao/sleigh_bells_r1.wav` | sao · 8.0 ·  | 3 |
 | **traffic_bed** | ถนนใหญ่ 8 เลนกลางวัน รถผ่าน แตรไกล | EP6 bed …→cranes, EP8 bed …→interro | `public/absurd-cases/ep39/sfx_sao/traffic_bed_r1.wav` | sao · 8.0 ·  | 7 |
 | **underwater_bed** | ใต้น้ำ น้ำไหลอู้ๆ ฟองเบาๆ 9.5 วิ (EP38 ตอนโคมฉายทะเล) |  | `public/absurd-cases/ep38/sfx_sao/underwater_bed_r1.wav` | sao · 9.5 ·  | 1 |
 | **village_amb** | ถนนในหมู่บ้านไทยบ่ายแดดดี นกร้อง (ตัวหลักของฉากหมู่บ้าน) | EP10 bed jobHunt→lastLight, EP8b bed …→interro | `public/absurd-affiliate/ep3/sfx_sao/village_amb_r1.wav` | sao · 10.0 · 0.22 | 14 |
@@ -70,29 +70,30 @@ spot ตรงเฟรมที่ตัวละครทำ ใส่ก่�
 
 | เสียง | ใช้ตอนไหน | เคยใช้ | take ที่ดีที่สุด | engine · วิ · score | takes |
 |---|---|---|---|---|---|
-| **applause** | คนดูในหอประชุมปรบมือ (ต้อนรับ ปิดงาน) | EP18, AFF EP1 cheer | ☁ `sounds/applause/applause_r1_sao.wav` | sao · 4.0 · 0.33 | 7 |
-| **breath_in** | สูดหายใจลึกทางจมูกแล้วผ่อน ฉากสูดอากาศ/ดมกลิ่น | EP18 wedding, EP19 trip, EP23, AFF EP1 out1, AFF EP2 drip, AFF EP3 drip | `public/absurd-affiliate/ep1/sfx_sao/breath_in_r1.wav` | sao · 3.0 ·  | 9 |
-| **bush_rustle** | คนโผล่พรวดจากพุ่มไม้ ใบไม้กิ่งไม้กรอบแกรบ (affiliate EP3 สายลับซุ่ม) |  | ☁ `sounds/bush_rustle/bush_rustle_r1_sao.wav` | sao · 2.0 ·  | 2 |
+| **applause** | คนดูในหอประชุมปรบมือ (ต้อนรับ ปิดงาน) | EP18, AFF EP1 cheer | ☁ `sounds/applause/applause_r1_sao.wav` | sao · 4.0 · 0.33 | 8 |
+| **breath_in** | สูดหายใจลึกทางจมูกแล้วผ่อน ฉากสูดอากาศ/ดมกลิ่น | EP18 wedding, EP19 trip, EP23, AFF EP1 out1, AFF EP2 drip, AFF EP3 notice, AFF EP4 lean | `public/absurd-affiliate/ep1/sfx_sao/breath_in_r1.wav` | sao · 3.0 ·  | 10 |
+| **bush_rustle** | คนโผล่พรวดจากพุ่มไม้ ใบไม้กิ่งไม้กรอบแกรบ (affiliate EP3 สายลับซุ่ม) | AFF EP3 spies | `public/absurd-affiliate/ep3/sfx_sao/bush_rustle_r1.wav` | sao · 2.0 ·  | 3 |
 | **can_open_gulp** | เปิดกระป๋องฟู่ แล้วกลืนอึกๆ (EP29) | EP29 grab | `public/absurd-cases/ep29/sfx_sao/can_open_gulp_r1.wav` | sao · 3.0 ·  | 3 |
 | **cookie_break** | หักขนมกรอบนอกนุ่มในเป็นสองท่อน กร๊อบแล้วฉีกนุ่ม | EP34 crack | `public/absurd-cases/ep34/sfx_sao/cookie_break_r1.wav` | sao · 1.5 ·  | 4 |
 | **cough** | คนแก่ไอสองทีกระแอม ช่วงเงียบในศาล/ห้องสอบสวนก่อนพูด | EP17 soot, EP23 window, EP23 dial, EP23 faint, EP35 cry, EP8b cough | ☁ `sounds/cough/cough_r1_sao_ep8.wav` | sao · 2.5 · 0.36 | 8 |
-| **crowd_gasp** | ฝูงคนอ้าปากค้าง สูดลมเฮือกพร้อมกัน (ตกใจทั้งเมือง) | EP19 blank, EP31 burst, EP35 eat, EP36 reveal, EP37 lean, EP40 lift, EP40 burst, EP41 stick, AFF EP1 reveal, AFF EP2 queue, AFF EP3 queue | ☁ `sounds/crowd_gasp/crowd_gasp_r1_sao.wav` | sao · 2.0 · 0.16 | 18 |
+| **crowd_cheer** | ผู้ชายกลุ่มหนึ่งเฮดีใจ สั้นๆ ในห้อง | AFF EP4 cheer | `public/absurd-affiliate/ep4/sfx_sao/crowd_cheer_r1.wav` | sao · 3.0 ·  | 5 |
+| **crowd_gasp** | ฝูงคนอ้าปากค้าง สูดลมเฮือกพร้อมกัน (ตกใจทั้งเมือง) | EP19 blank, EP31 burst, EP35 eat, EP36 reveal, EP37 lean, EP40 lift, EP40 burst, EP41 stick, AFF EP1 reveal, AFF EP2 queue, AFF EP3 wire, AFF EP4 lid1 | ☁ `sounds/crowd_gasp/crowd_gasp_r1_sao.wav` | sao · 2.0 · 0.16 | 19 |
 | **crowd_heave** | คนหมู่มากออกแรงดึงพร้อมกัน ฮึบๆ (ชักเย่อ รุมดึง) | EP16 heave, EP36 rush, EP36 grab, EP41 dead | ☁ `sounds/crowd_heave/crowd_heave_r1_sao.wav` | sao · 3.0 · 0.14 | 7 |
-| **crowd_scramble** | กลุ่มผู้ชายตะโกนแย่งของกันชุลมุน ไม่เป็นคำ | AFF EP2 grab, AFF EP3 grab | `public/absurd-affiliate/ep2/sfx_sao/crowd_scramble_r1.wav` | sao · 3.0 ·  | 3 |
+| **crowd_scramble** | กลุ่มผู้ชายตะโกนแย่งของกันชุลมุน ไม่เป็นคำ | AFF EP2 grab | `public/absurd-affiliate/ep2/sfx_sao/crowd_scramble_r1.wav` | sao · 3.0 ·  | 3 |
 | **crowd_wail** | ผู้ชายทั้งกลุ่มร้องไห้โฮพร้อมกัน | AFF EP1 again | `public/absurd-affiliate/ep1/sfx_sao/crowd_wail_r1.wav` | sao · 3.0 ·  | 5 |
 | **crowd_yawn** | ฝูงคนหาวพร้อมกันทั้งเมือง (ทุกคนง่วงพร้อมกัน) |  | ☁ `sounds/crowd_yawn/crowd_yawn_r1_sao.wav` | sao · 4.0 · 0.11 | 4 |
 | **crunch_bite** | กัดและเคี้ยวผักกรอบๆ หนึ่งคำ (ส้มตำ) ตอนตัวเอกกินคำแรก | EP17 dig, EP17 bite, EP17 bite2, EP32 | ☁ `sounds/crunch_bite/crunch_bite_r1_sao.wav` | sao · 1.5 · 0.36 | 6 |
 | **flipflop_steps** | รองเท้าแตะเดินตบส้นแปะๆ บนทางเท้า (เดินเล่น ออกจากบ้าน) | EP12 | ☁ `sounds/flipflop_steps/flipflop_steps_r1_sao.wav` | sao · 4.0 · 0.29 | 5 |
 | **guard_sing** | ผู้ชายร้องเพลงเสียงดังเพี้ยนๆ ในโถงคอนกรีต (ผู้คุมร้องเพลง คาราโอเกะ) | EP13 release | ☁ `sounds/guard_sing/guard_sing_r1_sao.wav` | sao · 4.0 · 0.23 | 5 |
 | **knee_crack** | ข้อเข่าลั่นกึก ตอนนั่งยองๆ/ลุก (มุกคนแก่) | EP32 rise, EP6 knee | `public/absurd-cases/ep32/sfx_sao/knee_crack_r1.wav` | sao · 1.0 ·  | 5 |
-| **man_sigh** | ผู้ชายถอนหายใจโล่งสบาย ตอนได้ลมเย็น/สบายตัว | AFF EP2 blow, AFF EP2 test, AFF EP2 mine, AFF EP3 blow, AFF EP3 test, AFF EP3 mine | `public/absurd-affiliate/ep2/sfx_sao/man_sigh_r1.wav` | sao · 2.0 ·  | 3 |
-| **man_sob** | ผู้ชายร้องไห้โฮแบบเวอร์ คนเดียว | AFF EP1 burst, AFF EP1 dab | `public/absurd-affiliate/ep1/sfx_sao/man_sob_r1.wav` | sao · 3.0 ·  | 5 |
+| **man_sigh** | ผู้ชายถอนหายใจโล่งสบาย ตอนได้ลมเย็น/สบายตัว | AFF EP2 blow, AFF EP2 test, AFF EP2 mine | `public/absurd-affiliate/ep2/sfx_sao/man_sigh_r1.wav` | sao · 2.0 ·  | 3 |
+| **man_sob** | ผู้ชายร้องไห้โฮแบบเวอร์ คนเดียว | AFF EP1 burst, AFF EP1 dab, AFF EP4 pity | `public/absurd-affiliate/ep1/sfx_sao/man_sob_r1.wav` | sao · 3.0 ·  | 6 |
 | **mosquito** | ยุงบินหึ่งใกล้หู ตัวเดียว | EP20, EP21 | `public/absurd-cases/ep20/sfx_sao/mosquito_r1.wav` | sao · 5.0 ·  | 5 |
-| **newspaper_snap** | สะบัดหนังสือพิมพ์ลงพรึ่บ ตอนคนซุ่มอ่านหนังสือพิมพ์เผยตัว (affiliate EP3) |  | ☁ `sounds/newspaper_snap/newspaper_snap_r1_sao.wav` | sao · 1.5 ·  | 2 |
+| **newspaper_snap** | สะบัดหนังสือพิมพ์ลงพรึ่บ ตอนคนซุ่มอ่านหนังสือพิมพ์เผยตัว (affiliate EP3) | AFF EP3 spies | `public/absurd-affiliate/ep3/sfx_sao/newspaper_snap_r1.wav` | sao · 1.5 ·  | 3 |
 | **panting** | หอบเหนื่อยหลังวิ่ง ตอนหนีหรือไล่จับ | EP41 chase, EP6 knee | `public/absurd-cases/ep41/sfx_sao/panting_r1.wav` | sao · 3.0 ·  | 5 |
 | **scream_short** | ผู้หญิงกรี๊ดสั้นๆ ตกใจ (โดนผีหลอก) | EP13 boo, EP17, EP17 fire2, EP40 lift | ☁ `sounds/scream_short/scream_short_r1_sao.wav` | sao · 1.5 · 0.28 | 7 |
 | **skin_scratch** | เล็บเกาผิว/เสื้อรัวๆ — คันไปทั้งตัว EP21 | EP21 plate2 | `public/absurd-cases/ep21/sfx_sao/skin_scratch_r1.wav` | sao · 3.0 ·  | 2 |
-| **sniff** | สูดดมทางจมูก 2 ที ตอนได้กลิ่น | EP34 sniff, EP35 tears, EP35 cry, EP35 wipe, AFF EP1 lip, AFF EP1 calm | `public/absurd-affiliate/ep1/sfx_sao/sniff_r1.wav` | sao · 1.5 ·  | 7 |
+| **sniff** | สูดดมทางจมูก 2 ที ตอนได้กลิ่น | EP34 sniff, EP35 tears, EP35 cry, EP35 wipe, AFF EP1 lip, AFF EP1 calm, AFF EP4 pity | `public/absurd-affiliate/ep1/sfx_sao/sniff_r1.wav` | sao · 1.5 ·  | 8 |
 | **snow_steps** | เดินบนหิมะ กรอบๆ ทีละก้าว (EP30) | EP30 land | `public/absurd-cases/ep30/sfx_sao/snow_steps_r1.wav` | sao · 3.0 ·  | 1 |
 | **steps_road** | เดินช้าบนถนนยาง รองเท้าผ้าใบ ฉากเดินเล่นเปิดเรื่อง (loop ได้) | EP12 door, EP19 trip, EP27 walk, EP28 queue, EP29 cops, EP36 leave, EP41 dead, EP41 chase, EP8b | ☁ `sounds/steps_road/steps_road_r1_sao_ep8.wav` | sao · 5.0 · 0.24 | 12 |
 | **steps_stop** | เดิน 3 ก้าวแล้วหยุด ตรงจังหวะชะงัก/สังเกตเห็นความผิดปกติ | EP8b stop | ☁ `sounds/steps_stop/steps_stop_r1_sao_ep8.wav` | sao · 2.0 · 0.13 | 6 |
@@ -109,35 +110,38 @@ spot ตรงเฟรมที่ตัวละครทำ ใส่ก่�
 
 | เสียง | ใช้ตอนไหน | เคยใช้ | take ที่ดีที่สุด | engine · วิ · score | takes |
 |---|---|---|---|---|---|
-| **alarm_bell** | นาฬิกาปลุกกระดิ่งคู่ดังรัว (เปิดเรื่อง / ปลุก / สัญญาณเตือนแบบกลไก) | EP11 | ☁ `sounds/alarm_bell/alarm_bell_r1_sao.wav` | sao · 5.0 · 0.44 | 6 |
+| **alarm_bell** | นาฬิกาปลุกกระดิ่งคู่ดังรัว (เปิดเรื่อง / ปลุก / สัญญาณเตือนแบบกลไก) | EP11, AFF EP3 | ☁ `sounds/alarm_bell/alarm_bell_r1_sao.wav` | sao · 5.0 · 0.44 | 6 |
+| **box_lid_small** | เปิดฝากล่องกระดาษใบเล็ก (กล่องสุ่ม) ป๊อกเดียวเบาๆ | AFF EP4 | `public/absurd-affiliate/ep4/sfx_sao/box_lid_small_r1.wav` | sao · 1.5 ·  | 5 |
 | **breaker_clunk** | สับคัตเอาต์ ไฟดับ/ติดทั้งบ้าน |  | `public/absurd-cases/ep39/sfx_sao/breaker_clunk_r1.wav` | sao · 2.0 ·  | 3 |
-| **carton_open** | เปิดฝาลังกระดาษลูกฟูกใบใหญ่ | AFF EP1 flaps | `public/absurd-affiliate/ep1/sfx_sao/carton_open_r1.wav` | sao · 2.0 ·  | 6 |
+| **carton_open** | เปิดฝาลังกระดาษลูกฟูกใบใหญ่ | AFF EP1 flaps | `public/absurd-affiliate/ep1/sfx_sao/carton_open_r1.wav` | sao · 2.0 ·  | 7 |
+| **charm_jingle** | พวงกุญแจโดนยกขึ้นห้อย กริ๊งเบาๆ ครั้งเดียว | AFF EP4, AFF EP4 turn, AFF EP4 shake | `public/absurd-affiliate/ep4/sfx_sao/charm_jingle_r1.wav` | sao · 1.5 ·  | 5 |
 | **clock_tick** | นาฬิกาเดินติ๊กต็อก (ห้องเงียบ รอเวลา นับถอยหลัง เข็มวินาที) | EP11 ring, EP18 peel | ☁ `sounds/clock_tick/clock_tick_r1_sao.wav` | sao · 5.0 · 0.27 | 9 |
 | **coin_insert** | หยอดเหรียญลงช่องตู้ เหรียญไหลกริ๊ก (EP29) | EP29 eat | `public/absurd-cases/ep29/sfx_sao/coin_insert_r1.wav` | sao · 1.5 ·  | 3 |
 | **coin_scratch** | ขอบเหรียญขูดสติกเกอร์ขูด/สลากเป็นจังหวะสั้นๆ ถี่ๆ (EP36 การ์ดขูด) | EP36 | `public/absurd-cases/ep36/sfx_sao/coin_scratch_r1.wav` | sao · 3.0 ·  | 5 |
 | **dish_wash** | ล้างจานเซรามิกในซิงก์ น้ำก๊อกไหล จานกระทบกัน (EP36) | EP36 rush | `public/absurd-cases/ep36/sfx_sao/dish_wash_r1.wav` | sao · 4.0 ·  | 5 |
 | **domino_place** | วางโดมิโนตัวเดียวลงพื้นเบาๆ แก๊ก (ตั้งใจ ประณีต) | EP14 lastDomino, EP14 place, EP33, EP34 tagA, EP35 tip, EP36 deck, EP36 order | ☁ `sounds/domino_place/domino_place_r1_sao.wav` | sao · 1.0 · 0.22 | 9 |
 | **door_creak** | ประตูไม้เปิดเอี๊ยดยาว มีเสียงลูกบิดกริ๊กก่อน (เปิดประตูบ้าน ห้อง ตู้) | EP12, EP13 haunted | ☁ `sounds/door_creak/door_creak_r1_sao.wav` | sao · 3.0 · 0.39 | 6 |
-| **door_open** | เปิดประตูบ้านธรรมดา | EP32 door | ☁ `sounds/door_open/door_open_r1_sao_ep12.wav` | sao · 2.0 ·  | 4 |
+| **door_open** | เปิดประตูบ้านธรรมดา | EP32 door, AFF EP4 door | `public/absurd-affiliate/ep4/sfx_sao/door_open_r1.wav` | sao · 2.0 ·  | 5 |
 | **fan_gear** | เฟืองพัดลมตั้งโต๊ะส่ายดังกึกๆ ฉากพัดลม |  | `public/absurd-cases/ep40/sfx_sao/fan_gear_r1.wav` | sao · 2.5 ·  | 5 |
 | **fan_motor** | มอเตอร์พัดลม รุ่นเก่า | EP23 fan, EP27 ex1, EP40 fan | `public/absurd-cases/ep23/sfx_sao/fan_motor_r1.wav` | sao · 8.0 ·  | 5 |
 | **fan_winddown** | พัดลมค่อยๆ หยุดหมุน หลังถูกปิด/ยึด | EP21 stare | `public/absurd-cases/ep21/sfx_sao/fan_winddown_r1.wav` | sao · 4.0 ·  | 3 |
 | **flicker** | หลอดไฟกะพริบ ช่วงเพี้ยน/ไฟจะดับ |  | `public/absurd-cases/ep39/sfx_sao/flicker_r1.wav` | sao · 10.0 ·  | 3 |
 | **fridge_open** | เปิดตู้เย็น ขอบยางดูดป๊อก ไฟตู้เย็นติด | EP21 stare, EP25 door | `public/absurd-cases/ep20/sfx_sao/fridge_open_r1.wav` | sao · 2.0 ·  | 8 |
 | **gas_ignite** | บิดลูกบิดเตาแก๊สปิคนิค: คลิกแล้วไฟติดฟึ่บ (EP35) ไม่มีเสียงฟู่ต่อ ต้องซ้อน synth | EP35 ignite | `public/absurd-cases/ep35/sfx_sao/gas_ignite_r1.wav` | sao · 2.5 ·  | 2 |
-| **gift_lid** | เปิดฝากล่องของขวัญ กระดาษทิชชูกรอบแกรบ (EP30) | EP30 lid, EP37 want | `public/absurd-cases/ep30/sfx_sao/gift_lid_r1.wav` | sao · 2.0 ·  | 2 |
-| **house_door** | เปิดประตูบ้านไม้: กดลูกบิดกริ๊ก แล้วบานพับเอี๊ยดเบาๆ (ออกจากบ้าน กลับบ้าน) |  | ☁ `sounds/house_door/house_door_r1_sao.wav` | sao · 3.0 · 0.32 | 4 |
+| **gift_lid** | เปิดฝากล่องของขวัญ กระดาษทิชชูกรอบแกรบ (EP30) | EP30 lid, EP37 want | `public/absurd-affiliate/ep4/sfx_sao/gift_lid_r1.wav` | sao · 2.0 ·  | 3 |
+| **house_door** | เปิดประตูบ้านไม้: กดลูกบิดกริ๊ก แล้วบานพับเอี๊ยดเบาๆ (ออกจากบ้าน กลับบ้าน) |  | ☁ `sounds/house_door/house_door_r1_sao.wav` | sao · 3.0 · 0.32 | 5 |
 | **jar_lid** | ปิดฝาโหลแก้วหมุนแน่น ตอนเก็บ 'หลักฐาน' ใส่โหล | EP13 jarIn, EP19 jar, EP19 lid, EP21 halfout | ☁ `sounds/jar_lid/jar_lid_r1_audioldm2_ep3.wav` | sao · 2.0 ·  | 8 |
-| **knock** | เคาะประตู ตำรวจมาเคาะ/มีคนมา | EP10 tower, EP38 knock | ☁ `sounds/knock/knock_r1_sao_ep10.wav` | sao · 1.5 ·  | 4 |
-| **minifan_run** | พัดลมมือถือตัวจิ๋วกดเปิด รอบขึ้นเร็วแล้วเป่าลมต่อเนื่อง (affiliate EP2) | AFF EP2, AFF EP3 | `public/absurd-affiliate/ep2/sfx_sao/minifan_run_r1.wav` | sao · 4.0 ·  | 3 |
+| **key_turn** | ไขกุญแจบ้าน กลอนดีดกลับ | AFF EP4 turn | `public/absurd-affiliate/ep4/sfx_sao/key_turn_r1.wav` | sao · 1.5 ·  | 5 |
+| **knock** | เคาะประตู ตำรวจมาเคาะ/มีคนมา | EP10 tower, EP38 knock | `public/absurd-affiliate/ep4/sfx_sao/knock_r1.wav` | sao · 1.5 ·  | 5 |
+| **minifan_run** | พัดลมมือถือตัวจิ๋วกดเปิด รอบขึ้นเร็วแล้วเป่าลมต่อเนื่อง (affiliate EP2) | AFF EP2 | `public/absurd-affiliate/ep2/sfx_sao/minifan_run_r1.wav` | sao · 4.0 ·  | 3 |
 | **mw_door** | ปิดประตูไมโครเวฟกลอนดังแกร๊ก | EP34 mwClose | `public/absurd-cases/ep34/sfx_sao/mw_door_r1.wav` | sao · 1.0 ·  | 4 |
 | **mw_hum** | ไมโครเวฟทำงานหึ่ง จานหมุน (นับถอยหลังในเวฟ) | EP34 ding | `public/absurd-cases/ep34/sfx_sao/mw_hum_r1.wav` | sao · 4.0 ·  | 4 |
 | **noodle_plop** | ก้อนบะหมี่หล่นลงน้ำเดือด จุ๋มเล็กๆ (EP35) | EP35 drop | `public/absurd-cases/ep35/sfx_sao/noodle_plop_r1.wav` | sao · 1.5 ·  | 2 |
-| **ring_click** | สวิตช์พลาสติกเปิดริงไลท์ คลิกแล้วฮัมเบาๆ | EP11 unhand, EP9 ring | ☁ `sounds/ring_click/ring_click_r1_sao.wav` | sao · 1.5 · 0.35 | 6 |
+| **ring_click** | สวิตช์พลาสติกเปิดริงไลท์ คลิกแล้วฮัมเบาๆ | EP11 unhand, EP9 ring, AFF EP4 thread | ☁ `sounds/ring_click/ring_click_r1_sao.wav` | sao · 1.5 · 0.35 | 7 |
 | **rocking_chair** | เก้าอี้โยกไม้ลั่นเอี๊ยดช้าๆ เป็นจังหวะ (ฉากเกษียณ บ้านเก่า กลางคืน) | EP13 retire | ☁ `sounds/rocking_chair/rocking_chair_r1_sao.wav` | sao · 4.0 · 0.39 | 5 |
 | **scissors_snip** | กรรไกรใหญ่ตัดกระดาษหนาฉับเดียว (ตัดหนังสือ ตัดเอกสาร) |  | ☁ `sounds/scissors_snip/scissors_snip_r1_sao.wav` | sao · 1.2 · 0.26 | 4 |
 | **tissue_pull** | ดึงทิชชู่ออกจากห่อหนึ่งแผ่น | AFF EP1 | `public/absurd-affiliate/ep1/sfx_sao/tissue_pull_r1.wav` | sao · 1.0 ·  | 5 |
-| **usb_plug** | เสียบปลั๊ก USB คลิกเดียวสั้นๆ (EP38 เสียบโคมไฟ) | EP38, EP38 off | `public/absurd-affiliate/ep3/sfx_sao/usb_plug_r1.wav` | sao · 1.0 ·  | 2 |
+| **usb_plug** | เสียบปลั๊ก USB คลิกเดียวสั้นๆ (EP38 เสียบโคมไฟ) | EP38, EP38 off, AFF EP3 plug | `public/absurd-affiliate/ep3/sfx_sao/usb_plug_r1.wav` | sao · 1.0 ·  | 2 |
 | **washer_wash** | เครื่องซักผ้าฝาบนกำลังซัก น้ำกระฉอกเป็นจังหวะ (EP28) | EP28 | `public/absurd-cases/ep28/sfx_sao/washer_wash_r1.wav` | sao · 8.0 ·  | 3 |
 | **water_boil** | น้ำเดือดในหม้อ ฟองปุดๆ ต่อเนื่อง (EP35 ต้มบะหมี่) วนเป็น bed ได้ | EP35 pour | `public/absurd-cases/ep35/sfx_sao/water_boil_r1.wav` | sao · 6.0 ·  | 2 |
 | **gear_creak** | เฟืองลั่นเอี๊ยด ของเก่าขยับ |  | ☁ `sounds/gear_creak/gear_creak_v1_r1_audioldm2.wav` | audioldm2 ·  ·  | 2 |
@@ -153,9 +157,9 @@ spot ตรงเฟรมที่ตัวละครทำ ใส่ก่�
 
 | เสียง | ใช้ตอนไหน | เคยใช้ | take ที่ดีที่สุด | engine · วิ · score | takes |
 |---|---|---|---|---|---|
-| **dial_beeps** | ตัวเลขดิจิทัลวิ่ง/นับเร็วขึ้นเรื่อยๆ ตอนมิเตอร์พุ่ง | EP17 phoneUp, EP18 phoneUp, EP19 phoneUp, EP20 dial, EP20 dial2, EP21 dial, EP21 dial2, EP22 dial, EP23 dial, EP25 dial, EP26 dial, EP27 dial, EP31 phoneUp, EP33 phoneUp, EP34 phoneUp, EP35 phoneUp, EP36 phoneUp, EP37 phoneUp, EP38 phoneUp, EP7 dial, AFF EP1 phoneUp, AFF EP2 phoneUp, AFF EP3 phoneUp | `public/absurd-affiliate/ep1/sfx_sao/dial_beeps_r1.wav` | sao · 2.0 ·  | 28 |
+| **dial_beeps** | ตัวเลขดิจิทัลวิ่ง/นับเร็วขึ้นเรื่อยๆ ตอนมิเตอร์พุ่ง | EP17 phoneUp, EP18 phoneUp, EP19 phoneUp, EP20 dial, EP20 dial2, EP21 dial, EP21 dial2, EP22 dial, EP23 dial, EP25 dial, EP26 dial, EP27 dial, EP31 phoneUp, EP33 phoneUp, EP34 phoneUp, EP35 phoneUp, EP36 phoneUp, EP37 phoneUp, EP38 phoneUp, EP7 dial, AFF EP1 phoneUp, AFF EP2 phoneUp, AFF EP3 phoneUp, AFF EP4 phoneUp | `public/absurd-affiliate/ep1/sfx_sao/dial_beeps_r1.wav` | sao · 2.0 ·  | 29 |
 | **phone_alert** | เสียงเตือนฉุกเฉินมือถือ ติ๊ดๆ ตอนแจ้งเตือนทั้งประเทศ/แอปแจ้ง | EP20 answer, EP21 answer, EP21 answer2, EP22 answer, EP23 answer, EP25 redial0, EP26, EP27 ring, EP31 views, EP7 alert | `public/absurd-cases/ep20/sfx_sao/phone_alert_r1.wav` | sao · 2.0 ·  | 12 |
-| **phone_taps** | นิ้วแตะจอ 3 ทีแล้วเสียงรอสาย ตรงช็อตกดโทรแจ้งตำรวจ | EP10 oneBar, EP10 press, EP10 judgeType, EP11 press, EP12 press, EP13 press, EP14 press, EP15 press, EP16, EP16 press, EP20 hang, EP20 cut, EP21 retract, EP22 answer, EP31, EP32 phoneUp, EP33 phoneUp, EP34 phoneUp, EP34 tap, EP35 phoneUp, EP36 phoneUp, EP37 phoneUp, EP38 phoneUp, EP39 phoneUp, EP40 phoneUp, EP41 phoneUp, EP8b press, EP9 press, EP9 phone2, AFF EP1 phoneUp, AFF EP2 phoneUp, AFF EP3 phoneUp | `public/absurd-affiliate/ep1/sfx_sao/phone_taps_r1.wav` | sao · 2.0 · 0.21 | 30 |
+| **phone_taps** | นิ้วแตะจอ 3 ทีแล้วเสียงรอสาย ตรงช็อตกดโทรแจ้งตำรวจ | EP10 oneBar, EP10 press, EP10 judgeType, EP11 press, EP12 press, EP13 press, EP14 press, EP15 press, EP16, EP16 press, EP20 hang, EP20 cut, EP21 retract, EP22 answer, EP31, EP32 phoneUp, EP33 phoneUp, EP34 phoneUp, EP34 tap, EP35 phoneUp, EP36 phoneUp, EP37 phoneUp, EP38 phoneUp, EP39 phoneUp, EP40 phoneUp, EP41 phoneUp, EP8b press, EP9 press, EP9 phone2, AFF EP1 phoneUp, AFF EP2 phoneUp, AFF EP3 phoneUp, AFF EP4 phoneUp | `public/absurd-affiliate/ep1/sfx_sao/phone_taps_r1.wav` | sao · 2.0 · 0.21 | 31 |
 
 ## ตำรวจ / หน่วยพิเศษบุก / จับกุม
 
@@ -163,22 +167,22 @@ spot ตรงเฟรมที่ตัวละครทำ ใส่ก่�
 
 | เสียง | ใช้ตอนไหน | เคยใช้ | take ที่ดีที่สุด | engine · วิ · score | takes |
 |---|---|---|---|---|---|
-| **barrier_drop** | แผงกั้นถนนเหล็กวางกระแทกพื้น ฉากปิดล้อม | AFF EP2 barrier, AFF EP3 barrier | `public/absurd-affiliate/ep2/sfx_sao/barrier_drop_r1.wav` | sao · 1.5 ·  | 3 |
-| **cable_cinch** | สายแลน/สายยางพันรัดแน่น ตอนมัดเสาอากาศไขว้หลัง | EP10 lan, EP10 tie | ☁ `sounds/cable_cinch/cable_cinch_r1_sao.wav` | sao · 2.0 · 0.24 | 6 |
-| **car_brake** | รถมาเบรกจอด ยางเอี๊ยดสั้นๆ แล้วเครื่องเดินเบา (รถตำรวจมาถึง) | EP15 charge, EP15 reach, EP17, EP19 cars, EP22 cars1, EP29 cops, EP31 busStop, EP40 halt, EP41 arrive, AFF EP2 brake, AFF EP3 brake | ☁ `sounds/car_brake/car_brake_r1_sao.wav` | sao · 2.5 · 0.15 | 14 |
-| **car_door_open** | เปิดประตูรถแรงๆ ลมพัดเข้า ตอนตำรวจลงรถกลางพายุ | EP7 jump, AFF EP2 brake, AFF EP3 brake | `public/absurd-affiliate/ep2/sfx_sao/car_door_open_r1.wav` | sao · 1.5 ·  | 5 |
+| **barrier_drop** | แผงกั้นถนนเหล็กวางกระแทกพื้น ฉากปิดล้อม | AFF EP2 barrier | `public/absurd-affiliate/ep2/sfx_sao/barrier_drop_r1.wav` | sao · 1.5 ·  | 3 |
+| **cable_cinch** | สายแลน/สายยางพันรัดแน่น ตอนมัดเสาอากาศไขว้หลัง | EP10 lan, EP10 tie, AFF EP3 wire | ☁ `sounds/cable_cinch/cable_cinch_r1_sao.wav` | sao · 2.0 · 0.24 | 6 |
+| **car_brake** | รถมาเบรกจอด ยางเอี๊ยดสั้นๆ แล้วเครื่องเดินเบา (รถตำรวจมาถึง) | EP15 charge, EP15 reach, EP17, EP19 cars, EP22 cars1, EP29 cops, EP31 busStop, EP40 halt, EP41 arrive, AFF EP2 brake | ☁ `sounds/car_brake/car_brake_r1_sao.wav` | sao · 2.5 · 0.15 | 14 |
+| **car_door_open** | เปิดประตูรถแรงๆ ลมพัดเข้า ตอนตำรวจลงรถกลางพายุ | EP7 jump, AFF EP2 brake | `public/absurd-affiliate/ep2/sfx_sao/car_door_open_r1.wav` | sao · 1.5 ·  | 5 |
 | **car_door_slam** | ปิดประตูรถแรงๆ ปึ้ง (ยัดผู้ต้องหาลงเบาะหลัง) | EP14 backseat, EP29 cops, EP41 ring | ☁ `sounds/car_door_slam/car_door_slam_r1_sao.wav` | sao · 1.5 · 0.4 | 7 |
-| **cuff_click** | กุญแจมือล็อก รุ่นเก่า (ใช้ cuffs ก่อน) | EP13 jarIn, EP21 cuff, EP22 cuff, EP23 cuff, EP24 aircuff, EP25 cuff1, EP25 cuff2, EP26 cuff, EP31 row, EP33 lift, EP33 unlock, EP34 whole, EP36 cuff1, EP37 cuffL, EP41 c0, AFF EP1, AFF EP2 cuff, AFF EP2 bail, AFF EP3 cuff, AFF EP3 bail | `public/absurd-affiliate/ep1/sfx_sao/cuff_click_r1.wav` | sao · 1.5 ·  | 20 |
-| **cuffs** | กุญแจมือรูดล็อกกริ๊กๆ ตรงเฟรมใส่กุญแจมือ (พีกช่วงจับกุม) | EP14 cuff, EP15 cuff, EP16 cuff, EP17 cuff, EP18 cuff, EP19 cuff, EP29 cuffd, EP30 cuff, EP32 cuff, EP33 cuff, EP34 cuff, EP35 cuff, EP36 cuffAll, EP37 cuffL, EP38 cuff, EP39 cuffL, EP40 sealed, EP41 snap, EP8b cuff, EP9 cuff | `public/absurd-affiliate/ep3/sfx_sao/cuffs_r1.wav` | sao · 2.0 · 0.43 | 27 |
-| **cuffs_drop** | กุญแจมือเหล็กตกถนน กระเด้งสองที (โยนของโลหะลงพื้น) | EP16 clat, EP22 slip2, EP33 unlock | ☁ `sounds/cuffs_drop/cuffs_drop_r1_sao.wav` | sao · 1.5 · 0.42 | 8 |
+| **cuff_click** | กุญแจมือล็อก รุ่นเก่า (ใช้ cuffs ก่อน) | EP13 jarIn, EP21 cuff, EP22 cuff, EP23 cuff, EP24 aircuff, EP25 cuff1, EP25 cuff2, EP26 cuff, EP31 row, EP33 lift, EP33 unlock, EP34 whole, EP36 cuff1, EP37 cuffL, EP41 c0, AFF EP1, AFF EP2 cuff, AFF EP2 bail | `public/absurd-affiliate/ep1/sfx_sao/cuff_click_r1.wav` | sao · 1.5 ·  | 20 |
+| **cuffs** | กุญแจมือรูดล็อกกริ๊กๆ ตรงเฟรมใส่กุญแจมือ (พีกช่วงจับกุม) | EP14 cuff, EP15 cuff, EP16 cuff, EP17 cuff, EP18 cuff, EP19 cuff, EP29 cuffd, EP30 cuff, EP32 cuff, EP33 cuff, EP34 cuff, EP35 cuff, EP36 cuffAll, EP37 cuffL, EP38 cuff, EP39 cuffL, EP40 sealed, EP41 snap, EP8b cuff, EP9 cuff, AFF EP3 boss, AFF EP4 cuff | `public/absurd-affiliate/ep3/sfx_sao/cuffs_r1.wav` | sao · 2.0 · 0.43 | 28 |
+| **cuffs_drop** | กุญแจมือเหล็กตกถนน กระเด้งสองที (โยนของโลหะลงพื้น) | EP16 clat, EP22 slip2, EP33 unlock | ☁ `sounds/cuffs_drop/cuffs_drop_r1_sao.wav` | sao · 1.5 · 0.42 | 9 |
 | **dog_pant** | สุนัขดมกลิ่นหอบแฮ่กๆ สลับสูดดม ตอนนั่งชี้ของกลาง | EP34 sit | `public/absurd-cases/ep34/sfx_sao/dog_pant_r1.wav` | sao · 3.0 ·  | 4 |
 | **dog_paws** | สุนัขตำรวจหลายตัววิ่งกรูเข้าห้อง เล็บกระทบพื้นกระเบื้อง | EP34 door | `public/absurd-cases/ep34/sfx_sao/dog_paws_r1.wav` | sao · 3.0 ·  | 4 |
 | **door_crash** | พังประตูไม้ล้มลงพื้น ตอนหน่วยบุกเข้าห้อง | EP31 burst, EP33 door, EP34 door, EP36 hatch, EP39 kick, EP5 kick | `public/absurd-cases/ep31/sfx_sao/door_crash_r1.wav` | sao · 2.5 ·  | 13 |
 | **door_kick** | เตะประตูห้องนอนเปิดกระแทกผนัง ตอนหน่วยบุกเข้าห้อง (ในบ้าน) | EP10 door, EP11 door, EP33 door, EP34 door, EP37 kick, EP9 door, AFF EP1 kick | ☁ `sounds/door_kick/door_kick_r1_sao.wav` | sao · 2.5 · 0.29 | 11 |
 | **engine_rev** | รถตำรวจหลายคันเร่งเครื่องพร้อมกัน ก่อนออกไล่ล่า | EP15 lift, EP31 night, EP40 doi, EP41 arrive, EP7 tyres | ☁ `sounds/engine_rev/engine_rev_r1_audioldm2_ep7.wav` | sao · 3.0 ·  | 8 |
 | **flood_on** | สปอตไลต์เปิดทีละดวงดังปึก ตรงจังหวะไฟส่องผู้ต้องหา (ใส่ 2 ชั้นห่าง 0.2 วิ) | EP8b | `public/absurd-cases/ep31/sfx_sao/flood_on_r1.wav` | sao · 2.5 · 0.32 | 6 |
-| **handcuffs** | กุญแจมือล็อก รุ่น AudioLDM2 (ใช้ cuffs ก่อน) | EP31 cuff, EP5, EP7 cuff, EP8 cuff | `public/absurd-cases/ep21/sfx_sao/handcuffs_r1.wav` | sao · 1.5 ·  | 13 |
-| **heavy_boots** | รองเท้าบู๊ตหนักวิ่ง รุ่นเก่า | EP11 carry, EP13 cops, EP22 aim, EP23 walk0, EP23 night, EP32 door, EP32 ringUp, EP33 stomp, EP35 zone | ☁ `sounds/heavy_boots/heavy_boots_r1_sao_ep11.wav` | sao · 5.0 ·  | 12 |
+| **handcuffs** | กุญแจมือล็อก รุ่น AudioLDM2 (ใช้ cuffs ก่อน) | EP31 cuff, EP5, EP7 cuff, EP8 cuff | `public/absurd-affiliate/ep4/sfx_sao/handcuffs_r1.wav` | sao · 1.5 ·  | 14 |
+| **heavy_boots** | รองเท้าบู๊ตหนักวิ่ง รุ่นเก่า | EP11 carry, EP13 cops, EP22 aim, EP23 walk0, EP23 night, EP32 door, EP32 ringUp, EP33 stomp, EP35 zone | `public/absurd-affiliate/ep4/sfx_sao/heavy_boots_r1.wav` | sao · 5.0 ·  | 13 |
 | **mask_breath** | หายใจผ่านหน้ากากกันแก๊ส ฟู่ๆ หน่วยพิเศษชุดป้องกัน | EP21 clear, EP23, EP24, EP25, EP35 seal | `public/absurd-cases/ep21/sfx_sao/mask_breath_r1.wav` | sao · 3.0 ·  | 10 |
 | **mask_cough** | ไอผ่านหน้ากากกันแก๊ส อู้อี้ (มุกกลิ่นแรง) | EP8 cough | `public/absurd-cases/ep23/sfx_sao/mask_cough_r1.wav` | sao · 2.0 ·  | 5 |
 | **net_throw** | เหวี่ยงแห: วูบกว้างแล้วตะกั่วถ่วงตกกราว (EP38 ตำรวจน้ำเหวี่ยงแหใส่โลมาบนเพดาน) จังหวะตกคือยอดที่สอง หลัง 0.6 วิ | EP38 | `public/absurd-cases/ep38/sfx_sao/net_throw_r1.wav` | sao · 2.0 ·  | 1 |
@@ -186,15 +190,15 @@ spot ตรงเฟรมที่ตัวละครทำ ใส่ก่�
 | **police_arrive** | รถตำรวจมาจอด รุ่นเก่า | EP22 cars0 | ☁ `sounds/police_arrive/police_arrive_r1_sao_ep13.wav` | sao · 6.0 ·  | 6 |
 | **police_sirens** | ไซเรนตำรวจหลายคันบนถนนเมือง (กำลังมาก) | EP17 tongs, EP18, EP19, EP22, EP40 doi, EP41 brake, EP6 courtExt, EP7 interro, EP8 scrape | ☁ `sounds/police_sirens/police_sirens_r1_audioldm2_ep7.wav` | sao · 6.0 ·  | 15 |
 | **police_whistle** | นกหวีดตำรวจจราจรเป่า (ตำรวจจราจรมาถึง สั่งหยุด เรียกรถ) | EP12 cop, EP16 army, EP26 run, EP28 frogs, EP29 cops, EP40 halt | ☁ `sounds/police_whistle/police_whistle_r1_sao.wav` | sao · 3.0 · 0.27 | 10 |
-| **radio_squelch** | วิทยุสื่อสารตำรวจซ่า-แกร๊ก ก่อน/หลังสั่งการ | EP22 lookup, EP33 megaUp, EP36 aim, EP37 aim, EP39 kick, EP41 mega, AFF EP1 kick, AFF EP2 tape, AFF EP3 tape | `public/absurd-affiliate/ep1/sfx_sao/radio_squelch_r1.wav` | sao · 1.5 ·  | 12 |
+| **radio_squelch** | วิทยุสื่อสารตำรวจซ่า-แกร๊ก ก่อน/หลังสั่งการ | EP22 lookup, EP33 megaUp, EP36 aim, EP37 aim, EP39 kick, EP41 mega, AFF EP1 kick, AFF EP2 tape, AFF EP3 spies, AFF EP4 rush | `public/absurd-affiliate/ep1/sfx_sao/radio_squelch_r1.wav` | sao · 1.5 ·  | 13 |
 | **rope_rappel** | เชือกโรยตัววิ่งผ่านห่วงเสียงซิปยาวแล้วกระแทก — หน่วยจู่โจมโรยตัวลงมา (EP36) | EP36 | `public/absurd-cases/ep36/sfx_sao/rope_rappel_r1.wav` | sao · 2.0 ·  | 5 |
-| **siren** | ไซเรนตำรวจคันเดียวใกล้ๆ ถนนเงียบ เข้าก่อนภาพตำรวจ แล้ว loop ใต้ช็อตบุก | EP10 interro, EP11 interro, EP12 towed, EP13 mediate, EP14 interro, EP15 reach, EP16 army, EP38 marine, EP8b scrape, EP9 bag, AFF EP2 van, AFF EP3 van | `public/absurd-affiliate/ep2/sfx_sao/siren_r1.wav` | sao · 7.0 · 0.34 | 16 |
+| **siren** | ไซเรนตำรวจคันเดียวใกล้ๆ ถนนเงียบ เข้าก่อนภาพตำรวจ แล้ว loop ใต้ช็อตบุก | EP10 interro, EP11 interro, EP12 towed, EP13 mediate, EP14 interro, EP15 reach, EP16 army, EP38 marine, EP8b scrape, EP9 bag, AFF EP2 van | `public/absurd-affiliate/ep2/sfx_sao/siren_r1.wav` | sao · 7.0 · 0.34 | 16 |
 | **spotlight_on** | สปอตไลต์สนามเปิดปึก+หึ่งไต่ รุ่น AudioLDM2 (ใช้ flood_on ก่อน) | EP22 spot, EP8 | `public/absurd-cases/ep22/sfx_sao/spotlight_on_r1.wav` | sao · 2.0 ·  | 5 |
 | **suit_breath** | หายใจในชุดป้องกัน รุ่นเก่า | EP11 pliers, EP35 bag | ☁ `sounds/suit_breath/suit_breath_r1_sao_ep11.wav` | sao · 6.0 ·  | 4 |
 | **swat_boots** | หน่วยบุกวิ่งเข้าห้อง บู๊ตหนัก อุปกรณ์กระทบ (ในอาคาร) | EP16 army, EP33 door, EP36 land, EP37 land, EP39 nogold, EP5 kick, EP8 swat | ☁ `sounds/swat_boots/swat_boots_r1_audioldm2_ep3.wav` | sao · 3.0 ·  | 16 |
-| **swat_indoor** | หน่วยบุกวิ่งเข้าห้องเล็ก บู๊ตบนพื้นไม้ อุปกรณ์กระทบ (ในอาคาร) | EP10 door, EP11 door, EP34 door, EP35 seal, EP9 door | ☁ `sounds/swat_indoor/swat_indoor_r1_sao.wav` | sao · 3.0 · 0.06 | 11 |
-| **swat_run** | หน่วยบุกวิ่งบนถนนยาง (กลางแจ้ง) ตรงคัตเข้าช็อต SWAT | EP26 run, EP31 burst, EP33 door, EP36 rush, EP37 land, EP39 kick, EP8b swat, AFF EP1 kick, AFF EP2 jump, AFF EP2 queue, AFF EP3 jump, AFF EP3 queue | `public/absurd-affiliate/ep1/sfx_sao/swat_run_r1.wav` | sao · 4.0 · 0.19 | 13 |
-| **tape_unroll** | ดึงเทปกั้นพื้นที่ (เทปเหลือง) ตอนกั้นที่เกิดเหตุ | EP35 wrap0, AFF EP2 barrier, AFF EP3 barrier | `public/absurd-affiliate/ep2/sfx_sao/tape_unroll_r1.wav` | sao · 2.0 ·  | 7 |
+| **swat_indoor** | หน่วยบุกวิ่งเข้าห้องเล็ก บู๊ตบนพื้นไม้ อุปกรณ์กระทบ (ในอาคาร) | EP10 door, EP11 door, EP34 door, EP35 seal, EP9 door, AFF EP3 boss, AFF EP4 rush | ☁ `sounds/swat_indoor/swat_indoor_r1_sao.wav` | sao · 3.0 · 0.06 | 12 |
+| **swat_run** | หน่วยบุกวิ่งบนถนนยาง (กลางแจ้ง) ตรงคัตเข้าช็อต SWAT | EP26 run, EP31 burst, EP33 door, EP36 rush, EP37 land, EP39 kick, EP8b swat, AFF EP1 kick, AFF EP2 jump, AFF EP2 queue | `public/absurd-affiliate/ep1/sfx_sao/swat_run_r1.wav` | sao · 4.0 · 0.19 | 13 |
+| **tape_unroll** | ดึงเทปกั้นพื้นที่ (เทปเหลือง) ตอนกั้นที่เกิดเหตุ | EP35 wrap0, AFF EP2 barrier | `public/absurd-affiliate/ep2/sfx_sao/tape_unroll_r1.wav` | sao · 2.0 ·  | 7 |
 | **tow_winch** | รถยกกว้านสลิงยกของขึ้น (ลากรถ ยกผู้ต้องหาขึ้นรถยก) | EP12 hook, EP18 tow | ☁ `sounds/tow_winch/tow_winch_r1_sao.wav` | sao · 4.0 · 0.31 | 6 |
 | **traffic_cones** | วางกรวยจราจรพลาสติกเร็วๆ ตอนปิดถนน | EP40 lift, EP6 cones | `public/absurd-cases/ep40/sfx_sao/traffic_cones_r1.wav` | sao · 2.0 ·  | 5 |
 | **tyre_squeal** | ล้อหมุนฟรีเอี๊ยดบนถนนเปียก รถตำรวจออกตัว | EP15 turnL, EP17, EP19 cars, EP22 cars1, EP40 doi, EP41 arrive, EP7 tyres | ☁ `sounds/tyre_squeal/tyre_squeal_r1_audioldm2_ep7.wav` | sao · 2.0 ·  | 10 |
@@ -211,18 +215,18 @@ bed ห้อง + spot เด่นหนึ่งเสียงต่อช�
 | เสียง | ใช้ตอนไหน | เคยใช้ | take ที่ดีที่สุด | engine · วิ · score | takes |
 |---|---|---|---|---|---|
 | **camera_shutter** | กล้องนักข่าวรัวชัตเตอร์พร้อมแฟลชในห้องแถลงข่าว (EP36) | EP36 flashA, EP36 flashB, EP37 flashA, EP37 flashB | `public/absurd-cases/ep36/sfx_sao/camera_shutter_r1.wav` | sao · 2.5 ·  | 6 |
-| **conveyor_belt** | สายพานเครื่องเอกซเรย์/ด่านศุลกากร เริ่มเดินแล้ววิ่งต่อเนื่อง | AFF EP2 scan, AFF EP2 only, AFF EP3 scan, AFF EP3 only | `public/absurd-affiliate/ep2/sfx_sao/conveyor_belt_r1.wav` | sao · 4.0 ·  | 2 |
-| **gavel** | ค้อนผู้พิพากษาเคาะแท่น 2 ที ตรงคำตัดสิน (เสียงดังสุดของคลิป peak ~0.62) | EP10, EP11 gavel, EP12 gavel, EP13 gavel, EP14 gavel, EP15 gavel, EP17 gavel, EP18 gavel, EP19, EP28 gavel, EP30 gavel, EP33 gavel, EP35 gavel, EP37 gavel, EP39 gavel, EP8b gavel, EP9, AFF EP2 gavel, AFF EP3 gavel | `public/absurd-affiliate/ep2/sfx_sao/gavel_r1.wav` | sao · 2.0 · 0.25 | 23 |
+| **conveyor_belt** | สายพานเครื่องเอกซเรย์/ด่านศุลกากร เริ่มเดินแล้ววิ่งต่อเนื่อง | AFF EP2 scan, AFF EP2 only | `public/absurd-affiliate/ep2/sfx_sao/conveyor_belt_r1.wav` | sao · 4.0 ·  | 2 |
+| **gavel** | ค้อนผู้พิพากษาเคาะแท่น 2 ที ตรงคำตัดสิน (เสียงดังสุดของคลิป peak ~0.62) | EP10, EP11 gavel, EP12 gavel, EP13 gavel, EP14 gavel, EP15 gavel, EP17 gavel, EP18 gavel, EP19, EP28 gavel, EP30 gavel, EP33 gavel, EP35 gavel, EP37 gavel, EP39 gavel, EP8b gavel, EP9, AFF EP2 gavel, AFF EP4 gavel | `public/absurd-affiliate/ep2/sfx_sao/gavel_r1.wav` | sao · 2.0 · 0.25 | 24 |
 | **knife_chop** | มีดผ่าลงขนมกรอบถึงโต๊ะ ฉึก (ผ่าพิสูจน์ของกลาง) | EP34 | `public/absurd-cases/ep34/sfx_sao/knife_chop_r1.wav` | sao · 1.0 ·  | 5 |
-| **lamp_click** | สวิตช์โคมไฟโต๊ะคลิกเดียว ตอนเปิดไฟส่องหน้าในห้องสอบสวน | EP11 interro, EP31 lineup, EP32 interro, EP35 pour, EP8b lamp | `public/absurd-affiliate/ep3/sfx_sao/lamp_click_r1.wav` | sao · 1.5 · 0.47 | 11 |
-| **mic_feedback** | ไมค์หอนสั้นๆ ก่อนแถลงข่าว/ประกาศ | EP33 megaUp, EP41 mega, EP7 blast | `public/absurd-cases/ep33/sfx_sao/mic_feedback_r1.wav` | sao · 1.5 ·  | 6 |
+| **lamp_click** | สวิตช์โคมไฟโต๊ะคลิกเดียว ตอนเปิดไฟส่องหน้าในห้องสอบสวน | EP11 interro, EP31 lineup, EP32 interro, EP35 pour, EP8b lamp, AFF EP3 boss | `public/absurd-affiliate/ep3/sfx_sao/lamp_click_r1.wav` | sao · 1.5 · 0.47 | 11 |
+| **mic_feedback** | ไมค์หอนสั้นๆ ก่อนแถลงข่าว/ประกาศ | EP33 megaUp, EP41 mega, EP7 blast, AFF EP4 horn | `public/absurd-affiliate/ep4/sfx_sao/mic_feedback_r1.wav` | sao · 1.5 ·  | 7 |
 | **noon_bell** | ระฆังตีเที่ยงหนึ่งครั้ง หางยาว บอกเวลา/เปลี่ยนช่วง | EP8 bell, EP8b bell | `public/absurd-cases/ep8/sfx_sao/noon_bell_r1.wav` | sao · 5.0 · 0.26 | 9 |
-| **pen_scribble** | ปากกาลูกลื่นเขียนเร็วบนกระดาษแล้วขีดเส้นใต้ ตอนเจ้าหน้าที่จดบันทึก | EP15 cross, EP34 cal, EP37 ring, EP9 note | ☁ `sounds/pen_scribble/pen_scribble_r1_sao.wav` | sao · 3.0 · 0.36 | 8 |
+| **pen_scribble** | ปากกาลูกลื่นเขียนเร็วบนกระดาษแล้วขีดเส้นใต้ ตอนเจ้าหน้าที่จดบันทึก | EP15 cross, EP34 cal, EP37 ring, EP9 note, AFF EP4 sock | ☁ `sounds/pen_scribble/pen_scribble_r1_sao.wav` | sao · 3.0 · 0.36 | 9 |
 | **pen_writing** | ปากกาเขียนบนกระดาษ จดบันทึกปากคำ | EP36 write | `public/absurd-cases/ep36/sfx_sao/pen_writing_r1.wav` | sao · 3.0 ·  | 3 |
 | **rubber_stamp** | ตรายางปั๊มกระดาษตุ้บเดียว รุ่น AudioLDM2 (ใช้ stamp ก่อน) | EP11 stamp, EP13 cut, EP14 plate2, EP19, EP22 stamp, EP23 stamp, EP30 stamp, EP6 stamp, EP8 stamp, AFF EP1 board | `public/absurd-affiliate/ep1/sfx_sao/rubber_stamp_r1.wav` | sao · 1.0 ·  | 14 |
 | **singing_bowl** | ขันสมาธิ/ระฆังเคาะครั้งเดียว หางยาว (วัด สำนักสมาธิ ความสงบ มุกปิดแบบนิ่ง) | EP11 | ☁ `sounds/singing_bowl/singing_bowl_r1_sao.wav` | sao · 5.0 · 0.25 | 5 |
-| **stamp** | ตรายางปั๊มกระดาษบนโต๊ะไม้ตุ้บ ตรงเฟรมปั๊ม (อนุมัติ/ตัดสิน/ปิดคดี) | EP18 stamp, EP34 stamp, EP8b stamp, AFF EP2 bail, AFF EP3 bail | `public/absurd-affiliate/ep2/sfx_sao/stamp_r1.wav` | sao · 1.5 · 0.15 | 10 |
-| **table_slam** | ฝ่ามือตบโต๊ะเหล็กห้องสอบสวน ปังเดียว | EP10, EP11, EP15 table, EP17 interro, EP23 sign, EP36 slam, EP39 bang, EP9, AFF EP1 slam | ☁ `sounds/table_slam/table_slam_r1_sao.wav` | sao · 1.5 · 0.31 | 16 |
+| **stamp** | ตรายางปั๊มกระดาษบนโต๊ะไม้ตุ้บ ตรงเฟรมปั๊ม (อนุมัติ/ตัดสิน/ปิดคดี) | EP18 stamp, EP34 stamp, EP8b stamp, AFF EP2 bail, AFF EP3 stamp | `public/absurd-affiliate/ep2/sfx_sao/stamp_r1.wav` | sao · 1.5 · 0.15 | 11 |
+| **table_slam** | ฝ่ามือตบโต๊ะเหล็กห้องสอบสวน ปังเดียว | EP10, EP11, EP15 table, EP17 interro, EP23 sign, EP36 slam, EP39 bang, EP9, AFF EP1 slam, AFF EP3 slap | ☁ `sounds/table_slam/table_slam_r1_sao.wav` | sao · 1.5 · 0.31 | 17 |
 | **tongs_creak** | คีมเหล็กยาวบีบดังเอี๊ยด ตอนคีบ 'หลักฐาน' | EP11 pliers, EP11 unhand, EP17 grip, EP35 lift, EP5 grab | ☁ `sounds/tongs_creak/tongs_creak_r1_audioldm2_ep5.wav` | sao · 2.0 ·  | 7 |
 | **wedding_bells** | ระฆังงานแต่งงานดังรัวอย่างมีความสุข | EP18 | ☁ `sounds/wedding_bells/wedding_bells_r1_sao.wav` | sao · 5.0 · 0.27 | 5 |
 | **gavel_metal** | ค้อนเคาะราวเหล็ก ดังกริ๊ง ศาลกลางแจ้ง/ศาลแปลกที่ | EP6 gavel, EP8 gavel | ☁ `sounds/gavel_metal/gavel_metal_r1_audioldm2_ep6.wav` | audioldm2 · 1.5 · 0.12 | 4 |
@@ -238,10 +242,10 @@ bed ห้อง + spot เด่นหนึ่งเสียงต่อช�
 | **bars_grip** | มือจับลูกกรงห้องขังแล้วเขย่าครั้งเดียว ดังกึงทุ้ม + สั่นสั้น (เปิดเรื่องในคุก; SA3 บน Mac) | EP20, EP21, EP21 stuck, EP22 pull, EP22 lodge, EP23 grab, EP23 peer, EP24 quake0, EP25 out24 | `public/absurd-cases/ep20/sfx_sao/bars_grip_r1.wav` | sao · 2.5 ·  | 6 |
 | **beep** | กำไล EM ที่ข้อเท้าร้องสองที ตอนรับโทษคุมประพฤติ | EP8b em | `public/absurd-cases/ep35/sfx_sao/beep_r1.wav` | sao · 2.0 · 0.33 | 6 |
 | **cell_door** | ประตูห้องขังเลื่อนปิดดังกึง ตรงคัตเข้าคุก | EP10 lidOpen, EP11 cellShut, EP12 cellShut, EP13 cellShut, EP14 cellShut, EP15 flip, EP16 cell, EP17 fridge, EP19 cell, EP28, EP29, EP30 job, EP38 shut, EP5 clang, EP7 cellDoor, EP9 darkCell, EP9 release | ☁ `sounds/cell_door/cell_door_r1_sao_ep9.wav` | sao · 2.5 ·  | 24 |
-| **chain_rattle** | โซ่เหล็กลากตึง ตอนพันธนาการเกินเหตุ | EP12 hook, EP15 interro, EP20 turn, EP26 cut, EP27 strain, EP28 lift, EP28 cuff, EP29 cuffm, EP29 cuffd, EP32 ringUp, EP34 whole, EP35 labDrop, EP39 cuffR, EP40 sealed, EP41 c1, EP6 chain | ☁ `sounds/chain_rattle/chain_rattle_r1_audioldm2_ep6.wav` | sao · 2.5 ·  | 17 |
+| **chain_rattle** | โซ่เหล็กลากตึง ตอนพันธนาการเกินเหตุ | EP12 hook, EP15 interro, EP20 turn, EP26 cut, EP27 strain, EP28 lift, EP28 cuff, EP29 cuffm, EP29 cuffd, EP32 ringUp, EP34 whole, EP35 labDrop, EP39 cuffR, EP40 sealed, EP41 c1, EP6 chain, AFF EP4 cuff, AFF EP4 forgot | `public/absurd-affiliate/ep4/sfx_sao/chain_rattle_r1.wav` | sao · 2.5 ·  | 18 |
 | **concrete_bars** | ก้อนปูนกระแทกลูกกรง ตอนขังของแปลกๆ (เสา/ก้อนปูน) | EP6 | `public/absurd-cases/ep24/sfx_sao/concrete_bars_r1.wav` | sao · 2.0 ·  | 5 |
 | **giant_lock** | แม่กุญแจยักษ์ล็อกดังกึงก้อง ปิดท้ายการขัง | EP11 gate, EP12 gate, EP13 gate, EP28 cuff, EP29 cuffm, EP32 ring, EP6 cuff | ☁ `sounds/giant_lock/giant_lock_r1_audioldm2_ep6.wav` | sao · 2.5 ·  | 11 |
-| **keys** | พวงกุญแจกรุ๊งกริ๊ง ผู้คุมเปิดห้องขัง | EP23 lead, EP33 unlock, EP38, EP41 key | `public/absurd-cases/ep20/sfx_sao/keys_r1.wav` | sao · 2.0 ·  | 7 |
+| **keys** | พวงกุญแจกรุ๊งกริ๊ง ผู้คุมเปิดห้องขัง | EP23 lead, EP33 unlock, EP38, EP41 key | `public/absurd-affiliate/ep4/sfx_sao/keys_r1.wav` | sao · 2.0 ·  | 8 |
 | **steel_lid_slam** | ฝากล่องเหล็กกระแทกปิด+แม่กุญแจล็อก ตอนขังของในกล่อง | EP10 boxShut, EP17 fridge | ☁ `sounds/steel_lid_slam/steel_lid_slam_r1_sao.wav` | sao · 2.0 · 0.37 | 6 |
 | **vest** | สวมเสื้อกั๊กสะท้อนแสง ผ้า+ตีนตุ๊กแก ตอนเริ่มบริการสังคม | EP8b vest | `public/absurd-cases/ep8/sfx_sao/vest_r1.wav` | sao · 2.0 · 0.13 | 5 |
 | **broom_sweep** | กวาดพื้นถนน ฉากทำงานบริการสังคม | EP8 vest | ☁ `sounds/broom_sweep/broom_sweep_r1_audioldm2_ep8.wav` | audioldm2 · 3.0 · 0.21 | 4 |
@@ -260,7 +264,7 @@ bed ห้อง + spot เด่นหนึ่งเสียงต่อช�
 | **fold** | พับแผ่นยางหนาครึ่ง ตบแปะ ตอนพับผู้ต้องหาที่แบน (เงา ผ้า) | EP19 cell, EP20 paper, EP23 mask, EP8b fold | ☁ `sounds/fold/fold_r1_sao_ep8.wav` | sao · 2.0 · 0.23 | 8 |
 | **ghost_moan** | ผีครางวู้ว ก้องในบ้านร้าง (บ้านผีสิง ผีหลอก) | EP13 boo | ☁ `sounds/ghost_moan/ghost_moan_r1_sao.wav` | sao · 3.0 · 0.39 | 5 |
 | **paper_tear** | ฉีกแผ่นปฏิทินออกจากเล่ม แควก แล้วกระดาษพลิ้ว | EP18 peel, EP22 slap, EP30 give, EP32 tear, EP33 peek, EP35 tear, EP40 again | ☁ `sounds/paper_tear/paper_tear_r1_sao.wav` | sao · 1.5 · 0.38 | 12 |
-| **paper_unroll** | ม้วนกระดาษยาวคลี่กลิ้งไปบนพื้น (EP30 บัญชีเด็กดื้อ) | EP30 unroll, EP33 roll1, AFF EP1 bill, AFF EP2 scan, AFF EP2 rise, AFF EP3 scan, AFF EP3 rise | `public/absurd-affiliate/ep1/sfx_sao/paper_unroll_r1.wav` | sao · 2.0 ·  | 6 |
+| **paper_unroll** | ม้วนกระดาษยาวคลี่กลิ้งไปบนพื้น (EP30 บัญชีเด็กดื้อ) | EP30 unroll, EP33 roll1, AFF EP1 bill, AFF EP2 scan, AFF EP2 rise, AFF EP3 form, AFF EP4 seal | `public/absurd-affiliate/ep1/sfx_sao/paper_unroll_r1.wav` | sao · 2.0 ·  | 7 |
 | **peel** | ลอกแผ่นยางเหนียวขึ้นจากถนน ดังแคว๊ก ตอนลอกเงา/สติกเกอร์/ของติดพื้น | EP27 slide, EP36 peel, EP8b peel | `public/absurd-cases/ep27/sfx_sao/peel_r1.wav` | sao · 3.0 · 0.26 | 8 |
 | **rubber_flap** | แผ่นยางเปียกตบพื้นแปะๆ ตอนของแบนขยับ | EP21 slide, EP22 pull, EP28 pull, EP35 swell, EP36 press, EP36 paste, EP40 sealed, EP8 | `public/absurd-cases/ep21/sfx_sao/rubber_flap_r1.wav` | sao · 2.0 ·  | 10 |
 | **rubber_shrink** | ลูกโป่งหดเร็วฟึ่บ ตอนของหด/คำตอบเป็นเสียงยาง | EP21 flat0, EP8 answer | `public/absurd-cases/ep21/sfx_sao/rubber_shrink_r1.wav` | sao · 1.0 ·  | 5 |
@@ -326,7 +330,7 @@ bed ห้อง + spot เด่นหนึ่งเสียงต่อช�
 |---|---|---|---|---|---|
 | **baton_wood** | กระบองฟาดกรอบไม้ ป๊อกๆ ไม่มีแก้วแตก ตอนรุมตีของ (EP9 ตีกระจก) | EP9 | ☁ `sounds/baton_wood/baton_wood_r1_sao.wav` | sao · 2.0 · 0.33 | 5 |
 | **body_fall** | คนล้มหงายลงพื้นแข็ง (ผู้ต้องหาหมดสติ ช็อก) | EP12 fall, EP16 pop, EP23 faint, EP26 land, EP27 ld4, EP28 fling, EP9 reel | ☁ `sounds/body_fall/body_fall_r1_sao_ep9.wav` | sao · 2.0 ·  | 15 |
-| **boom_hit** | ตูมหนักๆ ตรงคัตใหญ่ / เปิดเผยข้อหา (EP1 รุ่นเก่า) | EP31 burst, EP32 ring, EP33 stomp, EP33 gavel, EP34 cut2, EP34 stamp, EP35 swell, EP35 cuff, EP35 lvl, EP35 gavel, EP36 slam, EP36 land, EP36 reveal, EP37 kick, EP37 land, EP37 gavel, EP38, EP39, EP40, EP41, AFF EP1, AFF EP2, AFF EP3 | `public/absurd-affiliate/ep1/sfx_sao/boom_hit_r1.wav` | sao · 3.0 ·  | 17 |
+| **boom_hit** | ตูมหนักๆ ตรงคัตใหญ่ / เปิดเผยข้อหา (EP1 รุ่นเก่า) | EP31 burst, EP32 ring, EP33 stomp, EP33 gavel, EP34 cut2, EP34 stamp, EP35 swell, EP35 cuff, EP35 lvl, EP35 gavel, EP36 slam, EP36 land, EP36 reveal, EP37 kick, EP37 land, EP37 gavel, EP38, EP39, EP40, EP41, AFF EP1, AFF EP2, AFF EP3, AFF EP4 | `public/absurd-affiliate/ep1/sfx_sao/boom_hit_r1.wav` | sao · 3.0 ·  | 18 |
 | **brick_smash** | ค้อนปอนด์ทุบกำแพงอิฐ อิฐแตกร่วง ตอนตำรวจทุบห้อง | EP13 hit1, EP13 rubble, EP24 collapse, EP38 burst | ☁ `sounds/brick_smash/brick_smash_r1_sao.wav` | sao · 2.0 · 0.44 | 7 |
 | **can_drop** | กระป๋องตกลงถาดตู้กดน้ำ ตึง (EP29) | EP29 drop | `public/absurd-cases/ep29/sfx_sao/can_drop_r1.wav` | sao · 1.5 ·  | 3 |
 | **domino_cascade** | โดมิโนหลายร้อยตัวล้มพร้อมกันบนพื้นไม้ กริ๊กๆ รัว | EP14 quake, EP14 wobble | ☁ `sounds/domino_cascade/domino_cascade_r1_sao.wav` | sao · 3.0 · 0.25 | 5 |
