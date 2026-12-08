@@ -228,7 +228,7 @@ export const Street: React.FC<{t: number; out?: number}> = ({t, out = 0}) => {
 // a lamp on a cord swinging over it. The jar sits at the table centre (0, 0.76, 0).
 // =====================================================================================================
 export const TABLE_TOP = 0.76;
-export const Interro: React.FC<{t: number; swing: number; hideS?: boolean; chairs?: boolean; lampUp?: number; clutter?: boolean}> = ({t, swing, hideS, chairs = true, lampUp = 0, clutter = true}) => {
+export const Interro: React.FC<{t: number; swing: number; hideS?: boolean; chairs?: boolean; lampUp?: number; clutter?: boolean; /** strength of the lamp: lower it when people stand under it */ lamp?: number}> = ({t, swing, hideS, chairs = true, lampUp = 0, clutter = true, lamp = 30}) => {
   const wall = paint('int-wall', '#5E8587', [2, 1], 0.25), floor = tiles('int-floor', '#7C8286', '#6A6F73', 6, [3, 3]);
   const sway = Math.sin(t * 2.1) * 0.22 * swing;
   const steel = M('#9AA2A8', 0.35, 0.7);
@@ -256,7 +256,7 @@ export const Interro: React.FC<{t: number; swing: number; hideS?: boolean; chair
         <mesh position={[0, -0.45, 0]} material={M('#111', 0.6)}><cylinderGeometry args={[0.006, 0.006, 0.9, 4]} /></mesh>
         <mesh castShadow position={[0, -0.97, 0]} material={M('#2B3033', 0.4, 0.6)}><coneGeometry args={[0.22, 0.18, 18, 1, true]} /></mesh>
         <mesh position={[0, -1.02, 0]} material={MB('#FFF0C8')}><sphereGeometry args={[0.05, 10, 8]} /></mesh>
-        <spotLight position={[0, -1.0, 0]} target-position={[0, -3, 0]} angle={1.05} penumbra={0.6} intensity={30} distance={6} decay={1.6} color="#FFE2A8" castShadow shadow-mapSize={[1024, 1024]} shadow-bias={-0.001} />
+        <spotLight position={[0, -1.0, 0]} target-position={[0, -3, 0]} angle={1.05} penumbra={0.6} intensity={lamp} distance={6} decay={1.6} color="#FFE2A8" castShadow shadow-mapSize={[1024, 1024]} shadow-bias={-0.001} />
         <Glow p={[0, -1.05, 0]} c="#FFE2A8" s={0.6} o={0.6} />
       </group>
       <hemisphereLight args={['#86A4A8', '#2A2F31', 1.1]} />
