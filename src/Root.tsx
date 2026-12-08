@@ -47,6 +47,7 @@ import {AbsurdEp38, TOTAL as ABSURD38_TOTAL, BLUR_SUB as ABSURD38_SUB} from './e
 import {AffEp1, TOTAL as AFF1_TOTAL, BLUR_SUB as AFF1_SUB} from './episodes/AffEp1/Episode';
 import {AffEp2, TOTAL as AFF2_TOTAL, BLUR_SUB as AFF2_SUB} from './episodes/AffEp2/Episode';
 import {AffEp3, TOTAL as AFF3_TOTAL, BLUR_SUB as AFF3_SUB} from './episodes/AffEp3/Episode';
+import {AffEp4, TOTAL as AFF4_TOTAL, BLUR_SUB as AFF4_SUB} from './episodes/AffEp4/Episode';
 import {AbsurdEp39, TOTAL as ABSURD39_TOTAL, BLUR_SUB as ABSURD39_SUB} from './episodes/AbsurdEp39/Episode';
 import {AbsurdEp40, TOTAL as ABSURD40_TOTAL, BLUR_SUB as ABSURD40_SUB} from './episodes/AbsurdEp40/Episode';
 import {AbsurdEp41, TOTAL as ABSURD41_TOTAL, BLUR_SUB as ABSURD41_SUB} from './episodes/AbsurdEp41/Episode';
@@ -124,6 +125,8 @@ export const Root: React.FC = () => (
     <Composition id="AffEp2Blur" component={AffEp2} durationInFrames={AFF2_TOTAL * AFF2_SUB} fps={30 * AFF2_SUB} width={1080} height={1920} schema={qualitySchema} defaultProps={{quality: 'fast' as const}} />
     <Composition id="AffEp3" component={AffEp3} durationInFrames={AFF3_TOTAL} fps={30} width={1080} height={1920} schema={qualitySchema} defaultProps={{quality: 'fast' as const}} />
     <Composition id="AffEp3Blur" component={AffEp3} durationInFrames={AFF3_TOTAL * AFF3_SUB} fps={30 * AFF3_SUB} width={1080} height={1920} schema={qualitySchema} defaultProps={{quality: 'fast' as const}} />
+    <Composition id="AffEp4" component={AffEp4} durationInFrames={AFF4_TOTAL} fps={30} width={1080} height={1920} schema={qualitySchema} defaultProps={{quality: 'fast' as const}} />
+    <Composition id="AffEp4Blur" component={AffEp4} durationInFrames={AFF4_TOTAL * AFF4_SUB} fps={30 * AFF4_SUB} width={1080} height={1920} schema={qualitySchema} defaultProps={{quality: 'fast' as const}} />
     <Composition id="AbsurdEp39" component={AbsurdEp39} durationInFrames={ABSURD39_TOTAL} fps={30} width={1080} height={1920} schema={qualitySchema} defaultProps={{quality: 'fast' as const}} />
     <Composition id="AbsurdEp39Blur" component={AbsurdEp39} durationInFrames={ABSURD39_TOTAL * ABSURD39_SUB} fps={30 * ABSURD39_SUB} width={1080} height={1920} schema={qualitySchema} defaultProps={{quality: 'fast' as const}} />
     <Composition id="AbsurdEp40" component={AbsurdEp40} durationInFrames={ABSURD40_TOTAL} fps={30} width={1080} height={1920} schema={qualitySchema} defaultProps={{quality: 'fast' as const}} />
