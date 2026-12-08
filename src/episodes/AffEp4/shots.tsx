@@ -191,8 +191,8 @@ export const SHOT_FN: Record<string, (t: number, lt: number, C: Cast) => ShotOut
   key: (t, lt, C) => ({node: keyOn(C, t), cam: mv({pos: [0.0, 1.2, 0.3], look: [0.0, 1.15, -0.14], fov: 50}, lt, {arrive: 0.03, push: 0.09, shake: near(t, [ev('thread')], 0.06) ? 0.002 : 0}), bg: {color: '#D9CBAE'}}),
   // the lens goes through the doorway with the charm
   door: (t, lt, C) => { const a = -sm((t - ev('door')) / 0.55) * DOOR; const lx = LOCK[0] - 0.45, lz = LOCK[2] + 0.05; const c: V3 = [0.45 + lx * Math.cos(a) + lz * Math.sin(a), LOCK[1], -lx * Math.sin(a) + lz * Math.cos(a)]; const k = -a / DOOR, w = cl(lt / 1.25);   // w: a slow drift round the lock before the door moves; x stays inside the jambs (−0.455) all the way
-    return {node: doorShot(C, t), cam: mv({pos: add(c, lerp3([lerp(-0.2, -0.05, w), lerp(0.14, 0.04, w), 0.43], [-0.17, 0.05, 0.4], k)), look: add(c, lerp3([0.015, -0.045, 0], [-0.04, -0.035, 0], k)), fov: 44}, lt, {arrive: 0.03, push: 0.09}), bg: {color: '#2A3552'}}; },
-  want: (t, lt, C) => ({node: last(C, t), cam: mv({pos: [-0.05, 1.2, 0.76], look: [0.0, 0.905, -0.5], fov: 53}, lt, {arrive: 0.03, push: 0.045}), bg: HB}),
+    return {node: doorShot(C, t), cam: mv({pos: add(c, lerp3([lerp(-0.24, -0.05, w), lerp(0.17, 0.04, w), 0.43], [-0.17, 0.05, 0.4], k)), look: add(c, lerp3([0.015, -0.045, 0], [-0.04, -0.035, 0], k)), fov: 46}, lt, {arrive: 0.03, push: 0.17}), bg: {color: '#2A3552'}}; },
+  want: (t, lt, C) => ({node: last(C, t), cam: mv({pos: [-0.05, 1.2, 0.76], look: [0.0, 0.89, -0.5], fov: 54}, lt, {arrive: 0.03, push: 0.09}), bg: HB}),
   hero: (t, lt, C) => ({node: last(C, t), cam: mv({pos: [0.056 - 0.018 * lt, 1.0, 0.52], look: [0.02, 0.905, -0.25], fov: 50}, lt, {arrive: 0.02, push: 0.02}), bg: HB}),
 };
 void [FIG, PX];
