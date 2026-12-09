@@ -84,10 +84,10 @@ const man = (C: Cast, t: number, ph: string) => {
 const act1 = (C: Cast, t: number) => { const ph = from(t, 'call') ? 'call' : from(t, 'charge') ? 'point' : from(t, 'brush') ? 'look' : 'squeeze'; return <>{bath(t)}{man(C, t, ph)}</>; };
 
 // ---- the rangers' pickup: a truckload standing in the bed, stops in front of his house
-const TRUCK = (t: number) => { const u = Math.max(0, ev('brake') - t); return {x: 9 * u * u, roll: -t * 9}; };
+const TRUCK = (t: number) => { const u = Math.max(0, ev('brake') - t); const x = 9 * u * u; return {x, roll: x / 0.37}; };   // the wheels turn with the distance: they stop with the truck
 const BED: [number, number][] = [[0.38, -0.75], [-0.38, -0.75], [0.38, -1.25], [-0.38, -1.25], [0.38, -1.75], [-0.38, -1.75], [0.38, -2.25], [-0.38, -2.25]];
 const truck = (C: Cast, t: number) => { const {x, roll} = TRUCK(t); const Y = -HP; const jolt = t > ev('brake') ? 0.06 * Math.exp(-(t - ev('brake')) * 5) * Math.sin((t - ev('brake')) * 18) : 0;
-  return <><Village />{DAY([0, 0, 0])}<group position={[x, 0, 0.6]}><Pickup position={[0, 0, 0]} yaw={Y} color="#2E5E3C" roll={roll} /><DoorLogo position={[0.35, 0.86, 0.925]} /></group>
+  return <><Village />{DAY([0, 0, 0])}<group position={[x, 0, 0.6]}><Pickup position={[0, 0, 0]} yaw={Y} color="#2E5E3C" roll={roll} cargo={false} /><DoorLogo position={[0.35, 0.86, 0.925]} /></group>
     {BED.map(([lx, lz], i) => { const p = on([x, 0, 0.6], Y, lx, 0, lz); const g = guy(C, RANGERS[i], p[0] + jolt * (i % 2 ? 1 : 0.7), p[2], Y + 0.15 * Math.sin(i * 2.1), t, {face: i % 3 ? 'angry' : 'shout', look: [-6, 1.6, 0.6], y: 0.62, rx: -jolt * 2}); return <React.Fragment key={i}>{done(g)}</React.Fragment>; })}</>; };
 
 // ---- the raid: the door falls in, the rangers pour through
@@ -142,9 +142,9 @@ const tryIt = (C: Cast, t: number, cool: boolean) => <>{labSet(t)}{ROW.map(([id,
 // =====================================================================================================
 // COURT
 // =====================================================================================================
-const DK: V3 = [0, 1.16, 0.56];
+const DK: V3 = [0, 1.3, 0.56];   // on a 26 cm stand on the dock: the tube stays clear of the caption while the lens looks up at the judge
 const court = (C: Cast, t: number) => { const j = Judge(C, t, ev('gavel'), {look: [0, 1.3, 0.6]}); const p: V3 = add(DK, [0, TUBE.cap, 0]);
-  return <><Court t={t} />{j.node}<CourtLife t={t} /><pointLight position={[0.4, 2.3, 1.9]} color="#FFE9C8" intensity={2.4} distance={5} decay={1.2} /><mesh position={[0, 1.1, 0.56]} material={PM('#5A3019', 'aff5-stand')} castShadow receiveShadow><boxGeometry args={[0.24, 0.12, 0.18]} /></mesh>
+  return <><Court t={t} />{j.node}<CourtLife t={t} /><pointLight position={[0.4, 2.3, 1.9]} color="#FFE9C8" intensity={2.4} distance={5} decay={1.2} /><mesh position={[0, 1.17, 0.56]} material={PM('#5A3019', 'aff5-stand')} castShadow receiveShadow><boxGeometry args={[0.24, 0.26, 0.18]} /></mesh>
     <Tube position={p} rotation={[0, 0.12 * Math.sin(t * 0.8), 0]} /><CapCuffs p={p} /><Exhibit position={[-0.53, 1.92, -2.3]} rotation={[0, 0.12, 0]} w={0.5} /><Form position={[0.62, 1.62, -2.82]} rotation={[-0.5, 0, 0]} n={0} w={0.24} /></>; };
 
 // =====================================================================================================
@@ -171,7 +171,7 @@ const want = (C: Cast, t: number) => { const k = sm((t - ev('pick') + 0.1) / 0.7
   return <>{bath(t, {plants: 1})}{done(m)}<Tube position={p} rotation={[0, Math.PI - 0.25 * (1 - k), 0]} /><Brush position={[0.98, TOP + BR.tuft + 0.0055, -1.46]} rotation={[0, Math.PI - 0.2, 0]}><Gel /></Brush></>; };
 const HT: V3 = [0.78, TOP + TUBE.cap, -1.4];
 const hero = (C: Cast, t: number) => { const m = guy(C, 'nai', MAN[0], MAN[1] + 0.15, Math.PI, t, {face: 'open', look: HT});
-  return <>{bath(t, {plants: 1})}{done(m)}<Tube position={HT} rotation={[0, Math.PI - 0.12, 0]} /><Brush position={[0.85, TOP + BR.tuft + 0.0055, -1.47]} rotation={[0, 0.45, 0]}><Gel /></Brush></>; };
+  return <>{bath(t, {plants: 1})}{done(m)}<Tube position={HT} rotation={[0, Math.PI - 0.12, 0]} /><Brush position={[0.84, TOP + BR.tuft + 0.0055, -1.4]} rotation={[0, -1.0, 0]}><Gel /></Brush></>; };
 
 // =====================================================================================================
 const stub = (t: number, lt: number, C: Cast): ShotOut => ({node: act1(C, t), cam: mv({pos: [1.75, 1.7, 0.2], look: [0.95, 1.1, -1.2], fov: 50}, lt, {arrive: 0, push: 0}), bg: {color: '#EFE4D6'}});
@@ -179,11 +179,11 @@ const HB = {color: '#EFE4D6'};
 const WRITTEN: Record<string, (t: number, lt: number, C: Cast) => ShotOut> = {
   // frame 0: the bead is half out on the brush, the tube's face to the lens
   open: (t, lt, C) => ({node: act1(C, t), cam: mv({pos: [0.92, 1.4, -1.78], look: [0.985, 1.3, -1.0], fov: 56}, lt, {arrive: 0, push: 0.1}), bg: HB}),
-  squeeze: (t, lt, C) => ({node: act1(C, t), cam: mv({pos: [1.01, 1.25, -1.54], look: [0.99, 1.235, -1.32], fov: 42}, lt, {arrive: 0.02, push: 0.08}), bg: HB}),
+  squeeze: (t, lt, C) => ({node: act1(C, t), cam: mv({pos: [1.01, 1.26, -1.55], look: [0.99, 1.25, -1.32], fov: 52}, lt, {arrive: 0.02, push: 0.08}), bg: HB}),
   brush: (t, lt, C) => { const h = lerp3(H0, HL, sm((t - ev('lift') + 0.15) / 0.35)); return {node: act1(C, t), cam: mv({pos: add(h, [0.015 + 0.03 * Math.sin(lt * 1.4), 0.018 + 0.008 * lt, -0.18 + 0.025 * lt]), look: add(h, [0, -0.012, 0]), fov: 42}, lt, {arrive: 0.02, push: 0.1}), bg: HB}; },
   stare: (t, lt, C) => ({node: act1(C, t), cam: mv({pos: [0.86, 1.6, -1.74], look: [0.95, 1.57, -0.95], fov: 42}, lt, {arrive: 0.03, push: 0.1}), bg: HB}),
   charge: (t, lt, C) => ({node: act1(C, t), cam: mv({pos: [0.42, 1.58, -1.68], look: [0.97, 1.47, -1.05], fov: 50}, lt, {arrive: 0.04, push: 0.08}), bg: HB}),
-  accuse: (t, lt, C) => { const z = sm((t - ev('plate')) / 0.17); return {node: act1(C, t), cam: mv({pos: [0.99 + 0.02 * Math.sin(lt * 2.2), 1.47, -1.76], look: [0.96, 1.62, -0.95], fov: 54 - 8 * z}, lt, {arrive: 0.03, push: 0.05, shake: near(t, [ev('plate')], 0.1) ? 0.01 : 0}), bg: HB}; },
+  accuse: (t, lt, C) => { const z = sm((t - ev('plate')) / 0.17); return {node: act1(C, t), cam: mv({pos: [0.99 + 0.02 * Math.sin(lt * 2.2), 1.47, -1.76], look: [0.96, 1.62, -0.95], fov: 54 - 8 * z - 4 * lt}, lt, {arrive: 0.03, push: 0.05, shake: near(t, [ev('plate')], 0.1) ? 0.01 : 0}), bg: HB}; },
   call: (t, lt, C) => ({node: act1(C, t), cam: mv({pos: [1.4, 1.62, -1.7], look: [0.95, 1.5, -0.95], fov: 48}, lt, {arrive: 0.05, push: 0.1}), bg: HB}),
   truck: (t, lt, C) => ({node: truck(C, t), cam: mv({pos: [4.6, 3.0, 3.2], look: [0.6, 1.25, 0.5], fov: 46}, lt, {arrive: 0.03, push: 0.08, shake: near(t, [ev('brake')], 0.15) ? 0.01 : 0}), bg: SKY}),
   raid: (t, lt, C) => ({node: raid(C, t), cam: mv({pos: [0.1, 1.55, -1.4], look: [1.5, 1.2, 0.3], fov: 52}, lt, {arrive: 0.02, push: 0.06, shake: near(t, [ev('burst')], 0.15) ? 0.012 : 0}), bg: HB}),
@@ -193,7 +193,7 @@ const WRITTEN: Record<string, (t: number, lt: number, C: Cast) => ShotOut> = {
   again: (t, lt, C) => ({node: lab(C, t, true), cam: mv({pos: add(LH, [-0.05 + 0.03 * Math.sin(lt * 1.6), 0.03 + 0.01 * lt, 0.15 - 0.03 * lt]), look: add(LH, [-0.006, -0.008, 0]), fov: 40}, lt, {arrive: 0.02, push: 0.1}), bg: {color: '#EEF2F3'}}),
   try: (t, lt, C) => ({node: tryIt(C, t, false), cam: mv({pos: [0.05, 1.55, 1.9], look: [0, 1.4, -0.6], fov: 50}, lt, {arrive: 0.03, push: 0.08}), bg: {color: '#EEF2F3'}}),
   cool: (t, lt, C) => ({node: tryIt(C, t, true), cam: mv({pos: [-0.08, 1.6, 1.45], look: [0, 1.5, -0.6], fov: 46}, lt, {arrive: 0.03, push: 0.1}), bg: {color: '#EEF2F3'}}),
-  court: (t, lt, C) => ({node: court(C, t), cam: mv({pos: [0.03, 1.36, 1.2], look: [0.0, 1.12, -0.6], fov: 50}, lt, {arrive: 0.015, push: 0.05, shake: near(t, [ev('gavel')], 0.1) ? 0.007 : 0}), bg: {color: '#3A2A1E'}}),
+  court: (t, lt, C) => ({node: court(C, t), cam: mv({pos: [0.03 + 0.06 * lt, 1.45, 1.25 - 0.1 * lt], look: [0.0, 1.43, -0.6], fov: 50 - 2 * lt}, lt, {arrive: 0.015, push: 0.05, shake: near(t, [ev('gavel')], 0.1) ? 0.007 : 0}), bg: {color: '#3A2A1E'}}),
   morning: (t, lt, C) => ({node: morning(C, t), cam: mv({pos: [1.02, 1.6, -1.76], look: [0.78, 1.5, -0.95], fov: 56}, lt, {arrive: 0.03, push: 0.08}), bg: HB}),
   door: (t, lt, C) => ({node: doorShot(C, t), cam: mv({pos: [4.3, 1.55, 1.0], look: [1.9, 1.35, 0.5], fov: 44}, lt, {arrive: 0.03, push: 0.1}), bg: {color: '#E7DCCB'}}),
   reserve: (t, lt, C) => ({node: reserve(C, t), cam: mv({pos: [-1.5, 2.0, 1.55], look: [0.55, 0.85, -0.8], fov: 54}, lt, {arrive: 0.02, push: 0.08}), bg: HB}),
