@@ -37443,6 +37443,166 @@
   "store": "sounds/key_turn/key_turn_r4_sao.wav"
  },
  {
+  "cue": "mint_exhale",
+  "rank": 1,
+  "path": "tools/ai-sfx/out_sao_aff5/mint_exhale_r1.wav",
+  "engine": "sao",
+  "score": null,
+  "episode": null,
+  "prompt": "a few adults breathing out through the mouth after brushing teeth, one long relieved refreshed exhale, airy breath that fades out, no words, soft breathy air, cool and airy, small tiled room, close, dry",
+  "target": "people breathing out in relief",
+  "tags": [
+   "ambience",
+   "voice"
+  ],
+  "sha": "72043c1d11a4eddc78b4b0ee06a5cb34a4fdbd6d",
+  "local": false,
+  "sec": 2.5,
+  "sr": 44100,
+  "ch": 2,
+  "store": "sounds/mint_exhale/mint_exhale_r1_sao.wav"
+ },
+ {
+  "cue": "mint_exhale",
+  "rank": 2,
+  "path": "tools/ai-sfx/out_sao_aff5/mint_exhale_r2.wav",
+  "engine": "sao",
+  "score": null,
+  "episode": null,
+  "prompt": "a few adults breathing out through the mouth after brushing teeth, one long relieved refreshed exhale, airy breath that fades out, no words, soft breathy air, cool and airy, small tiled room, close, dry",
+  "target": "people breathing out in relief",
+  "tags": [
+   "ambience",
+   "voice"
+  ],
+  "sha": "0827bcb9f26ebd5b26d91e712e4077141421766b",
+  "local": false,
+  "sec": 2.5,
+  "sr": 44100,
+  "ch": 2,
+  "store": "sounds/mint_exhale/mint_exhale_r2_sao.wav"
+ },
+ {
+  "cue": "mint_exhale",
+  "rank": 3,
+  "path": "tools/ai-sfx/out_sao_aff5/mint_exhale_r3.wav",
+  "engine": "sao",
+  "score": null,
+  "episode": null,
+  "prompt": "a few adults breathing out through the mouth after brushing teeth, one long relieved refreshed exhale, airy breath that fades out, no words, soft breathy air, cool and airy, small tiled room, close, dry",
+  "target": "people breathing out in relief",
+  "tags": [
+   "ambience",
+   "voice"
+  ],
+  "sha": "7606c5936f9854ea78d495a28a6c13d7cbd42652",
+  "local": false,
+  "sec": 2.5,
+  "sr": 44100,
+  "ch": 2,
+  "store": "sounds/mint_exhale/mint_exhale_r3_sao.wav"
+ },
+ {
+  "cue": "mint_exhale",
+  "rank": 4,
+  "path": "tools/ai-sfx/out_sao_aff5/mint_exhale_r4.wav",
+  "engine": "sao",
+  "score": null,
+  "episode": null,
+  "prompt": "a few adults breathing out through the mouth after brushing teeth, one long relieved refreshed exhale, airy breath that fades out, no words, soft breathy air, cool and airy, small tiled room, close, dry",
+  "target": "people breathing out in relief",
+  "tags": [
+   "ambience",
+   "voice"
+  ],
+  "sha": "c94e6a6445308c70b5e0a53525a39aaa0255082c",
+  "local": false,
+  "sec": 2.5,
+  "sr": 44100,
+  "ch": 2,
+  "store": "sounds/mint_exhale/mint_exhale_r4_sao.wav"
+ },
+ {
+  "cue": "paste_squeeze",
+  "rank": 1,
+  "path": "tools/ai-sfx/out_sao_aff5/paste_squeeze_r1.wav",
+  "engine": "sao",
+  "score": null,
+  "episode": null,
+  "prompt": "plastic toothpaste tube squeezed onto a toothbrush, one slow squeeze, a soft wet squelch as gel is pushed out, ends with a tiny sticky pop, soft laminate plastic tube, thick clear gel, small and intimate, bathroom sink, close-up mic, dry",
+  "target": "toothpaste squeezed out of a tube",
+  "tags": [
+   "cartoon",
+   "material"
+  ],
+  "sha": "0d27c4ee4f417d7b5ec204290c145326773863c3",
+  "local": false,
+  "sec": 2.0,
+  "sr": 44100,
+  "ch": 2,
+  "store": "sounds/paste_squeeze/paste_squeeze_r1_sao.wav"
+ },
+ {
+  "cue": "paste_squeeze",
+  "rank": 2,
+  "path": "tools/ai-sfx/out_sao_aff5/paste_squeeze_r2.wav",
+  "engine": "sao",
+  "score": null,
+  "episode": null,
+  "prompt": "plastic toothpaste tube squeezed onto a toothbrush, one slow squeeze, a soft wet squelch as gel is pushed out, ends with a tiny sticky pop, soft laminate plastic tube, thick clear gel, small and intimate, bathroom sink, close-up mic, dry",
+  "target": "toothpaste squeezed out of a tube",
+  "tags": [
+   "cartoon",
+   "material"
+  ],
+  "sha": "ce4e4322cfbb3055bbb2792b150f44172965995b",
+  "local": false,
+  "sec": 2.0,
+  "sr": 44100,
+  "ch": 2,
+  "store": "sounds/paste_squeeze/paste_squeeze_r2_sao.wav"
+ },
+ {
+  "cue": "paste_squeeze",
+  "rank": 3,
+  "path": "tools/ai-sfx/out_sao_aff5/paste_squeeze_r3.wav",
+  "engine": "sao",
+  "score": null,
+  "episode": null,
+  "prompt": "plastic toothpaste tube squeezed onto a toothbrush, one slow squeeze, a soft wet squelch as gel is pushed out, ends with a tiny sticky pop, soft laminate plastic tube, thick clear gel, small and intimate, bathroom sink, close-up mic, dry",
+  "target": "toothpaste squeezed out of a tube",
+  "tags": [
+   "cartoon",
+   "material"
+  ],
+  "sha": "b9fa96ae45077db26ba82b42ef413369aefe31f9",
+  "local": false,
+  "sec": 2.0,
+  "sr": 44100,
+  "ch": 2,
+  "store": "sounds/paste_squeeze/paste_squeeze_r3_sao.wav"
+ },
+ {
+  "cue": "paste_squeeze",
+  "rank": 4,
+  "path": "tools/ai-sfx/out_sao_aff5/paste_squeeze_r4.wav",
+  "engine": "sao",
+  "score": null,
+  "episode": null,
+  "prompt": "plastic toothpaste tube squeezed onto a toothbrush, one slow squeeze, a soft wet squelch as gel is pushed out, ends with a tiny sticky pop, soft laminate plastic tube, thick clear gel, small and intimate, bathroom sink, close-up mic, dry",
+  "target": "toothpaste squeezed out of a tube",
+  "tags": [
+   "cartoon",
+   "material"
+  ],
+  "sha": "e3d5979fed377ee6a50842a0dbe14546b91c97ea",
+  "local": false,
+  "sec": 2.0,
+  "sr": 44100,
+  "ch": 2,
+  "store": "sounds/paste_squeeze/paste_squeeze_r4_sao.wav"
+ },
+ {
   "cue": "applause",
   "rank": 1,
   "path": "tools/ai-sfx/out_sao_town1/applause_r1.wav",
