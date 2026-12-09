@@ -1,0 +1,47 @@
+{
+ "_note": "EP42: ranges and comma pauses from Whisper segments (tools/ai-sfx/segments.py) + 4 RMS-valley splits; comma edges nudged into silence.",
+ "ep42-l001": {
+  "range": [0.24, 3.44],
+  "splits": [[1.42, 1.58]]
+ },
+ "ep42-l002": {
+  "range": [4.04, 6.99],
+  "splits": [[5.18, 5.40]]
+ },
+ "ep42-l003": {
+  "range": [7.41, 10.17],
+  "splits": [[8.34, 8.53]]
+ },
+ "ep42-l004": {
+  "range": [10.58, 12.45],
+  "splits": []
+ },
+ "ep42-l005": {
+  "range": [12.83, 16.15],
+  "splits": [[14.08, 14.40]]
+ },
+ "ep42-l006": {
+  "range": [16.47, 19.6],
+  "splits": [18.05]
+ },
+ "ep42-l007": {
+  "range": [19.96, 23.35],
+  "splits": [21.60]
+ },
+ "ep42-l008": {
+  "range": [23.68, 26.48],
+  "splits": [24.93]
+ },
+ "ep42-l009": {
+  "range": [26.67, 29.31],
+  "splits": [28.04]
+ },
+ "ep42-l010": {
+  "range": [29.52, 32.27],
+  "splits": [31.06]
+ },
+ "ep42-l011": {
+  "range": [32.56, 35.16],
+  "splits": [33.68]
+ }
+}
