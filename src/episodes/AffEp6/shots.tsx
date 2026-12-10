@@ -13,7 +13,7 @@ import {Phone} from '../AbsurdEp16/props';
 import {dir, touch} from '../AffEp2/shots';
 import {FrontDoor} from '../AffEp4/props';
 import {LT, SG, COPS} from './cast';
-import {Jar, JAR, glam, cheekK, Dab, pips, Tag, Dresser, DR, Station, DESK} from './props';
+import {Jar, JAR, glam, cheekK, Dab, pips, Tag, Dresser, DR, Station, DESK, Outside} from './props';
 
 export {CamRig};
 /** affiliate EP6 คดีดาวเต็มแก้ม (glitter gel no. 22 in a clear square jar: pink four-point stars and pale flakes in clear gel). He dabs it on and his
@@ -103,7 +103,7 @@ const doorScene = (C: Cast, t: number, o: {cuffs?: boolean} = {}) => { const cf 
   if (cf) { const d = 1 - sm((t - ev('cuff') + 0.3) / 0.3); const r = 0.024 * CR; hand(l.I, 'L', [JD[0] + r * 2.9 + 0.05, JD[1] + JAR.h * 0.55 + 0.03 + d * 0.07, JD[2] + 0.06], 'fist'); ex = <><Jar position={JD} rotation={[0, 0.25, 0]} /><JarCuffs p={JD} drop={d} yaw={Math.PI + (t > ev('cuff') ? 0.3 * Math.exp(-(t - ev('cuff')) * 3) * Math.sin((t - ev('cuff')) * 15) : 0)} /></>; }
   else if (rec) { const k = sm((t - ev('drop') - 0.1) / 0.3); const p: V3 = lerp3([DL[0] - 0.3, 1.05, DL[1] - 0.1], [DL[0] - 0.02, 1.47, DL[1] - 0.2], k); hand(l.I, 'L', add(p, [0, 0.04, 0.03]), 'fist');
     ex = <group position={p} rotation={[0, 0, 0.5 * Math.sin((t - ev('drop')) * 7) * Math.exp(-(t - ev('drop') - 0.4) * 1.2)]}><Handcuffs k={1} position={[0, -0.024 * CR * 1.45, 0]} rotation={[0, 0, HP]} size={CR} /></group>; }
-  return <><FrontDoor open={doorK(t) * 0.92} />{done(m)}{done(l)}{done(s)}{ex}</>; };
+  return <><FrontDoor open={doorK(t) * 0.92} /><Outside t={t} /><PoliceCar t={t} position={[1.5, 0, 6.2]} yaw={0} />{done(m)}{done(l)}{done(s)}{ex}</>; };
 
 // =====================================================================================================
 // THE STREET: the way back
@@ -183,7 +183,7 @@ const counter = (C: Cast, t: number, heroK: number) => { const sc = cl((t - ev('
 
 // =====================================================================================================
 const stub = (t: number, lt: number, C: Cast): ShotOut => ({node: act1(C, t), cam: mv({pos: [2.0, 1.5, -0.6], look: [1.2, 1.4, -0.6], fov: 50}, lt, {arrive: 0, push: 0}), bg: {color: '#BFD6E4'}});
-const RB = {color: '#BFD6E4'}, DB = {color: '#27304A'}, SB = {color: '#CBD5DC'};
+const RB = {color: '#BFD6E4'}, DB = {color: '#BFD6E4'}, SB = {color: '#CBD5DC'};   // DB: the door by day, like the bedroom before it and the street after it
 const WRITTEN: Record<string, (t: number, lt: number, C: Cast) => ShotOut> = {
   // frame 0: his finger is on his cheek, the stars already on the other one, the jar's top to the lens under his chin
   open: (t, lt, C) => { const n = act1(C, t), F = faceOf(C.nai); return {node: n, cam: mv({pos: add(F, [0.8, -0.1, 0.05]), look: add(F, [0, -0.17, 0]), fov: 54}, lt, {arrive: 0, push: 0.1}), bg: RB}; },

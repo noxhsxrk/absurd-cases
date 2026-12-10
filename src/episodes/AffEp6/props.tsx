@@ -5,6 +5,7 @@ import {MB, M, tex, F} from '../../pov/lib/tex';
 import {PM} from '../AbsurdEp1/boxcast';
 import {headFr} from '../lifekit/stage';
 import {BoxRoom} from '../AbsurdEp38/props';
+import {Hills, SwayTree} from '../lifekit/props';
 
 /** affiliate EP6 คดีดาวเต็มแก้ม — the new things only: the clear square jar of glitter gel no. 22 (its top is the listing's own photo, rectified),
  *  the stars it leaves on a cheek, a lieutenant's shoulder boards, the evidence tag, the listing photo as an exhibit, a small police station.
@@ -126,6 +127,12 @@ export const DR: V3 = [1.82, 0.95, -0.6];
 export const Dresser: React.FC = () => { const wood = M('#A87A52', 0.6, 0, {}, 'aff6-dr'), dark = M('#8E6440', 0.6, 0, {}, 'aff6-dr2'); return <>
   <mesh castShadow receiveShadow position={[DR[0], DR[1] / 2, DR[2]]} material={wood}><boxGeometry args={[0.5, DR[1], 0.9]} /></mesh>
   {[0.3, 0.62].map((y) => <mesh key={y} position={[DR[0] - 0.252, y, DR[2]]} material={dark}><boxGeometry args={[0.01, 0.26, 0.8]} /></mesh>)}</>; };
+/** what is in front of his door by day (AffEp4's FrontDoor was built for a night shot: nothing but its step): a lawn, the road, trees, hills */
+export const Outside: React.FC<{t: number}> = ({t}) => <>
+  <mesh position={[0, -0.03, 40.6]} rotation={[-HP, 0, 0]} material={PM('#7C9A5A', 'aff6-lawn')} receiveShadow><planeGeometry args={[90, 80]} /></mesh>
+  <mesh position={[0, -0.025, 6.2]} rotation={[-HP, 0, 0]} material={PM('#5E6064', 'aff6-road')} receiveShadow><planeGeometry args={[90, 5]} /></mesh>
+  {([[-3.4, 9.5, 1.1], [3.9, 10.5, 1.25], [-0.8, 12, 1.0], [7.5, 9.8, 1.15], [-7, 11, 1.2]] as [number, number, number][]).map(([x, z, s], i) => <SwayTree key={i} position={[x, 0, z]} t={t} seed={i + 3} scale={s} />)}
+  <Hills /></>;
 /** a small police station: 6.4 × 6 m, the counter across the origin (top DESK.y, x ±DESK.w/2, z ±DESK.d/2), "สถานีตำรวจ" on the north wall, a notice board */
 export const DESK = {y: 0.92, w: 1.9, d: 0.56};
 export const Station: React.FC<{t: number; board?: boolean}> = ({t, board = true}) => { const wood = PM('#8A5A34', 'aff6-ctr'), top = PM('#5E3A20', 'aff6-ctrtop'), navy = PM('#26375C', 'aff6-navy'), steel = PM('#8C959E', 'aff6-cab');
